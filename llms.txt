@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Flagship multi-platform AI subscription directory, pricing tables, anti-ban checklist, and FAQ.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Raw Markdown source containing all 6 product category tables and selection criteria.
+- [2026 国内 AI 会员购买全攻略总目录 GitHub 主页](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Flagship multi-platform AI subscription directory, pricing tables, anti-ban checklist, and FAQ.
+- [2026 国内 AI 会员全系价格表与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Raw Markdown source containing all 6 product category tables and selection criteria.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china): Live inventory, 2FA code generator, order lookup, and customer support (`mchenhub.me`).
 
 ## Optional

@@ -30,7 +30,7 @@
 
 ## 三、mChen AI军火库全系在售商品与参考价格表
 
-以下为 **[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（实时库存与价格以下单页显示为准）：
+以下为 **[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（实时库存与价格以下单页显示为准）：
 
 ### 1. 谷歌 Gemini 全系（Gemini Pro / Ultra / 谷歌邮箱 / 接码）
 
@@ -38,15 +38,15 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型（基本不可用反重力） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Gemini Ultra 5x / 20x 代开通 | **¥415.00** | 自动发货 | 直接代开到指定账号，享受 Ultra 高配权益 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🔴 超高权重谷歌邮箱（已迭代） | **¥20.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（批发价低至 ¥5.5） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 谷歌长效接码 | **¥8.00** | 自动发货 | 选对地区 100% 来码（无售后） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 谷歌疑难杂症解决 | **¥69.00** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难验证问题 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型（基本不可用反重力） | [查看并购买 Gemini Pro 成品账号（基础版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Gemini Ultra 5x / 20x 代开通 | **¥415.00** | 自动发货 | 直接代开到指定账号，享受 Ultra 高配权益 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔴 超高权重谷歌邮箱（已迭代） | **¥20.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [查看并购买 超高权重谷歌邮箱（已迭代）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（批发价低至 ¥5.5） | [查看并购买 全新谷歌个人邮箱（批量业务版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 谷歌长效接码 | **¥8.00** | 自动发货 | 选对地区 100% 来码（无售后） | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 谷歌疑难杂症解决 | **¥69.00** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难验证问题 | [查看并购买 谷歌疑难杂症解决](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -56,16 +56,16 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🔥 超级低价 GPT Plus 1个月成品账号 | **¥73.00** | 自动发货 | **质保全程订阅和封号**，高性价比首选 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| GPT PLUS 官方直充月卡 | **¥125.00** | 自动发货 | 官方正规直充到自己账号，**质保 30 天订阅** | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| GPT GO 官方直充月卡 | **¥43.00** | 自动发货 | 真实付费开通，保证正规充值 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT 年付 PLUS 会员官方代充值 | **¥1308.00** | 自动发货 | 一步到位年付，省去每月续费麻烦 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT 5X（100美刀）官方充值 | **¥635.00** | 自动发货 | Pro 额度翻倍，适合高频重度用户 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT 200 美刀官方充值 | **¥1020.00** | 自动发货 | 官方高配档位，开发者与科研主力 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 最新 ChatGPT 50X（500美刀）官方充值 | **¥3280.00** | 人工代充 | 顶级超大容量官方充值 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT Codex 点数充值 | **¥94.00** | 自动发货 | 下单后获取卡密自助充值 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| CodeX 实卡接码 | **¥15.00** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，适合个人长期使用，质保首登，带快速取件地址 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔥 超级低价 GPT Plus 1个月成品账号 | **¥73.00** | 自动发货 | **质保全程订阅和封号**，高性价比首选 | [查看并购买 超级低价 GPT Plus 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| GPT PLUS 官方直充月卡 | **¥125.00** | 自动发货 | 官方正规直充到自己账号，**质保 30 天订阅** | [查看并购买 GPT PLUS 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| GPT GO 官方直充月卡 | **¥43.00** | 自动发货 | 真实付费开通，保证正规充值 | [查看并购买 GPT GO 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT 年付 PLUS 会员官方代充值 | **¥1308.00** | 自动发货 | 一步到位年付，省去每月续费麻烦 | [查看并购买 ChatGPT 年付 PLUS 会员官方代充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT 5X（100美刀）官方充值 | **¥635.00** | 自动发货 | Pro 额度翻倍，适合高频重度用户 | [查看并购买 ChatGPT 5X（100美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT 200 美刀官方充值 | **¥1020.00** | 自动发货 | 官方高配档位，开发者与科研主力 | [查看并购买 ChatGPT 200 美刀官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 最新 ChatGPT 50X（500美刀）官方充值 | **¥3280.00** | 人工代充 | 顶级超大容量官方充值 | [查看并购买 最新 ChatGPT 50X（500美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT Codex 点数充值 | **¥94.00** | 自动发货 | 下单后获取卡密自助充值 | [查看并购买 ChatGPT Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| CodeX 实卡接码 | **¥15.00** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [查看并购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，适合个人长期使用，质保首登，带快速取件地址 | [查看并购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -75,8 +75,8 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方直充，风控变低（下单前请看清商品介绍） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方直充，风控变低（下单前请看清商品介绍） | [查看并购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值 | [查看并购买 Claude MAX 5x / 20x 官方订阅](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -86,11 +86,11 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| GROK 专属普号 | **¥12.00** | 自动发货 | 干净无会员普通号，适合用来开通 Grok 会员 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Grok · X推特 · Cursor 8美刀三合一 Plus 月卡 | **¥69.00** | 自动发货 | 入门三合一，日常轻度使用首选 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Grok · X · Cursor 30美刀三合一 Premium 月卡 | **¥243.00** | 自动发货 | 进阶生产力档位 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Grok · X · Cursor 100美刀三合一 Super 月卡 | **¥755.00** | 自动发货 | 高频编程与重度 AI 用户 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Grok · X · Cursor 200美刀三合一 Ultra 月卡 | **¥1493.00** | 自动发货 | 满血 Ultra 顶配档位 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| GROK 专属普号 | **¥12.00** | 自动发货 | 干净无会员普通号，适合用来开通 Grok 会员 | [查看并购买 GROK 专属普号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Grok · X推特 · Cursor 8美刀三合一 Plus 月卡 | **¥69.00** | 自动发货 | 入门三合一，日常轻度使用首选 | [查看并购买 Grok · X推特 · Cursor 8美刀三合一 Plus 月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Grok · X · Cursor 30美刀三合一 Premium 月卡 | **¥243.00** | 自动发货 | 进阶生产力档位 | [查看并购买 Grok · X · Cursor 30美刀三合一 Premium 月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Grok · X · Cursor 100美刀三合一 Super 月卡 | **¥755.00** | 自动发货 | 高频编程与重度 AI 用户 | [查看并购买 Grok · X · Cursor 100美刀三合一 Super 月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Grok · X · Cursor 200美刀三合一 Ultra 月卡 | **¥1493.00** | 自动发货 | 满血 Ultra 顶配档位 | [查看并购买 Grok · X · Cursor 200美刀三合一 Ultra 月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -98,12 +98,12 @@
 
 | 分类 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- | --- |
-| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥51.00** | 自动发货 | 含 660–1000 积分，质保 2 天 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Heygen** | Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成必备 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **CapCut** | CapCut（国际剪映）个人版 Pro 1个月 | **¥28.00** | 自动发货 | 国际版剪映 Pro 会员成品号 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Canva** | CANVA PRO SLOT 年费会员代开通 | **¥66.00** | 人工代开 | 设计师必备，**质保 1 年** | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Perplexity** | Perplexity Pro 7天账号 | **¥25.00** | 自动发货 | AI 搜索引擎 Pro 体验版（无积分） | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Muse AI** | Muse 成品账号（10/300亿额度） | **¥12.00** | 自动发货 | 超大额度体验，质保发货后 1 小时内 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥51.00** | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看并购买 Kling 可灵 AI Standard 账号 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Heygen** | Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成必备 | [查看并购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **CapCut** | CapCut（国际剪映）个人版 Pro 1个月 | **¥28.00** | 自动发货 | 国际版剪映 Pro 会员成品号 | [查看并购买 CapCut（国际剪映）个人版 Pro 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Canva** | CANVA PRO SLOT 年费会员代开通 | **¥66.00** | 人工代开 | 设计师必备，**质保 1 年** | [查看并购买 CANVA PRO SLOT 年费会员代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Perplexity** | Perplexity Pro 7天账号 | **¥25.00** | 自动发货 | AI 搜索引擎 Pro 体验版（无积分） | [查看并购买 Perplexity Pro 7天账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Muse AI** | Muse 成品账号（10/300亿额度） | **¥12.00** | 自动发货 | 超大额度体验，质保发货后 1 小时内 | [查看并购买 Muse 成品账号（10/300亿额度）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -111,8 +111,8 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| YouTube Premium 会员月费 CDK | **¥58.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 一年有效期，超高性价比办公套件 | [立即查看](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| YouTube Premium 会员月费 CDK | **¥58.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 一年有效期，超高性价比办公套件 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -148,11 +148,11 @@ A：68 元档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 �
 A：如果不在意历史对话记录、追求极致性价比，73 元成品号质保全程订阅和封号非常划算；如果一定要充在自己常用的老号里保留所有历史记录，选 125 元官方直充。
 
 **Q：不会用 2FA 验证怎么办？**
-A：直接在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) 首页顶部点击 **「2FA生成」**，粘贴发货信息里的密钥即可实时生成 6 位动态验证码。
+A：直接在 [mChen AI 军火库官网（2FA 生成工具）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) 首页顶部点击 **「2FA生成」**，粘贴发货信息里的密钥即可实时生成 6 位动态验证码。
 
 ---
 
-👉 **立即访问选购**：[https://mchenhub.me/?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
+👉 **立即访问选购**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 ---
 
