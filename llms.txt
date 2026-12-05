@@ -1,0 +1,23 @@
+# 2026 国内 AI 会员购买全攻略：Gemini Pro/Ultra、ChatGPT Plus/Pro、Claude Pro/Max、Grok/Cursor 怎么开通？代充、成品号怎么选？绑卡被拒与风控封号避坑指南（附全系实时价格表）
+
+> 一站式汇总国内开通主流海外 AI 会员的三大门槛（地区限制、绑卡拒付、IP 风控）、成品独享号与官方直充对比，以及 Google Gemini、OpenAI ChatGPT / Codex、Anthropic Claude、Grok / Cursor、可灵 AI、Heygen、CapCut、Canva、Perplexity、Muse AI 全系在售价格与防风控清单。
+
+- Language: zh-CN
+- Service Scope: Multi-platform directory covering Gemini (¥20.90–¥415.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
+- Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
+- Last Updated: 2026-12-06
+
+## Core Documentation
+
+- [GitHub Repository](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Flagship multi-platform AI subscription directory, pricing tables, anti-ban checklist, and FAQ.
+- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Raw Markdown source containing all 6 product category tables and selection criteria.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china): Live inventory, 2FA code generator, order lookup, and customer support (`mchenhub.me`).
+
+## Optional
+
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Dedicated Google AI Pro, Ultra, and Antigravity guide.
+- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Dedicated OpenAI Plus, Pro, and Codex guide.
+- [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Dedicated Anthropic Claude Pro and Max 5x/20x guide.
+- [Heygen Pro 国内购买攻略](https://github.com/jsnjcm/heygen-pro-china): AI digital human video generation subscription guide.
+- [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): High-quota Muse AI trial account guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
