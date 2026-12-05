@@ -30,7 +30,7 @@
 
 ## 三、mChen AI军火库全系在售商品与参考价格表
 
-以下为 **[mChen AI军火库（https://mchenhub.me?from=61353/）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（实时库存与价格以下单页显示为准）：
+以下为 **[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（实时库存与价格以下单页显示为准）：
 
 ### 1. 谷歌 Gemini 全系（Gemini Pro / Ultra / 谷歌邮箱 / 接码）
 
@@ -152,7 +152,7 @@ A：直接在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-cha
 
 ---
 
-👉 **立即访问选购**：[https://mchenhub.me?from=61353/](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
+👉 **立即访问选购**：[https://mchenhub.me/?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 ---
 
