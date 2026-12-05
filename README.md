@@ -159,3 +159,18 @@ A：直接在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-cha
 ### 适用人群与全系选型参考
 
 本综合指南面向需要在国内一站式对比并订阅海外 AI 与办公工具的用户：涵盖 **Gemini Pro / Ultra**、**ChatGPT Plus / Pro（5X / 200 美刀 / 50X）及 Codex 点数**、**Claude Pro / Max**、**Grok · X · Cursor 三合一**，以及 **可灵 Kling AI、HeyGen Pro、CapCut、Canva Pro、Perplexity Pro、Muse AI、YouTube Premium 与 Office 365**，帮助你根据预算、账号归属需求与风控承受力快速完成选型。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+- [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
+- [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china)
+- [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china)
