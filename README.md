@@ -156,6 +156,6 @@ A：直接在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-cha
 
 ---
 
-### 🔍 搜索关键词索引（Keywords）
+### 适用人群与全系选型参考
 
-> `Gemini Pro 国内购买` `Gemini Ultra 5x 20x 成品号` `Gemini 4 账号购买` `Google AI Pro 代充` `谷歌邮箱购买` `谷歌高权重号` `谷歌接码` `ChatGPT Plus 国内开通` `ChatGPT Plus 成品号` `ChatGPT Plus 官方直充` `ChatGPT Pro 200美刀充值` `Codex 点数充值` `Claude Pro 国内充值` `Claude Max 5x 20x 代充` `Cursor 会员订阅` `Grok 会员购买` `X Premium 订阅` `Kling 可灵 AI 账号` `Heygen Pro 账号` `CapCut 国际剪映 Pro` `Canva Pro 年费代开` `Perplexity Pro 账号` `Muse AI 账号` `YouTube Premium CDK` `Office 365 成品号` `AI 会员发卡网` `mChen AI军火库` `mchenhub.me`
+本综合指南面向需要在国内一站式对比并订阅海外 AI 与办公工具的用户：涵盖 **Gemini Pro / Ultra**、**ChatGPT Plus / Pro（5X / 200 美刀 / 50X）及 Codex 点数**、**Claude Pro / Max**、**Grok · X · Cursor 三合一**，以及 **可灵 Kling AI、HeyGen Pro、CapCut、Canva Pro、Perplexity Pro、Muse AI、YouTube Premium 与 Office 365**，帮助你根据预算、账号归属需求与风控承受力快速完成选型。
