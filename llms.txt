@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Multi-platform directory covering Gemini (¥20.90–¥415.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [2026 国内 AI 会员购买全攻略总目录 GitHub 主页](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Flagship multi-platform AI subscription directory, pricing tables, anti-ban checklist, and FAQ.
 - [2026 国内 AI 会员全系价格表与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Raw Markdown source containing all 6 product category tables and selection criteria.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china): Live inventory, 2FA code generator, order lookup, and customer support (`mchenhub.me`).
 
 ## Optional
