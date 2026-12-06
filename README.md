@@ -2,6 +2,8 @@
 
 **本仓库是 2026 年国内主流海外 AI 与效率会员的一站式对比与订阅全攻略**，覆盖 Google AI Pro / Gemini Ultra、ChatGPT Plus / Pro（5X/200美刀/50X）与 Codex、Claude Pro / Max、Grok · X · Cursor 三合一、可灵 Kling、HeyGen、CapCut、Canva、Perplexity 与 Muse AI 的参考报价、选型路径及防风控清单。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+
 在国内想开通 **Google AI Pro（Gemini Pro / Gemini Ultra）**、**ChatGPT Plus / Pro（Codex）**、**Claude Pro / Max** 或 **Cursor / Grok**，大多数人都会卡在同样的两步：要么提示“此优惠不适用于您的地区 / Your country is not supported”，要么好不容易折腾了虚拟卡，绑卡时直接被拒付甚至触发风控封号。
 
 这篇攻略直接把“**国内怎么稳定买到并长期使用主流 AI 会员**”讲清楚：国内直订到底卡在哪、成品独享号和官方直充代开怎么选、目前各主流 AI 产品的真实在售档位与价格，以及到手后的防风控避坑清单。
@@ -32,7 +34,7 @@
 
 ## 三、mChen AI军火库全系在售商品与参考价格表
 
-以下为 **[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（实时库存与价格以下单页显示为准）：
+以下为 **[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 全系在售商品整理（**2026-12-06 核验**，实时库存与价格以下单页显示为准）：
 
 ### 1. 谷歌 Gemini 全系（Gemini Pro / Ultra / 谷歌邮箱 / 接码）
 

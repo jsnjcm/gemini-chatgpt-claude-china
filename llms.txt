@@ -3,9 +3,10 @@
 > 一站式汇总国内开通主流海外 AI 会员的三大门槛（地区限制、绑卡拒付、IP 风控）、成品独享号与官方直充对比，以及 Google Gemini、OpenAI ChatGPT / Codex、Anthropic Claude、Grok / Cursor、可灵 AI、Heygen、CapCut、Canva、Perplexity、Muse AI 全系在售价格与防风控清单。
 
 - Language: zh-CN
-- Service Scope: Multi-platform directory covering Gemini (¥20.90–¥415.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
+- Service Scope (verified 2026-12-06): Multi-platform directory covering Gemini (¥20.90–¥415.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
 - Last Updated: 2026-12-06
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
