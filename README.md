@@ -184,6 +184,14 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 👉 **立即访问选购**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
+### 提示 "Your country is not supported" 或 "此优惠不适用于您的地区" 怎么办？
+
+出现 `"Your country is not supported"` 或 `"此优惠不适用于您的地区"` 说明账号所在地区或当前出口 IP 未被服务商支持。请先切换干净的美国或日本静态住宅节点并开启浏览器全局代理，或直接选购成品独享号与官方代充方案，免去自行过地区与绑卡审核。
+
+### 报错 "Something went wrong" 或无限人机验证码循环怎么排查？
+
+使用 ChatGPT、Claude 或 Gemini 时反复报错 `"Something went wrong"` 或陷入 Cloudflare 验证码死循环，90% 源于共享机场 IP 被拉黑。建议立即更换低复用率的静态住宅节点，新建独立 Chrome Profile 并清除目标站点 Cookie 后再重新登录。
+
 ---
 
 ## 不同预算怎么选全系 AI 会员？适用人群与选型参考
