@@ -2,9 +2,9 @@
 
 **本仓库是 2026 年国内主流海外 AI 与效率会员的一站式对比与订阅全攻略**，覆盖 Google AI Pro / Gemini Ultra、ChatGPT Plus / Pro（5X/200美刀/50X）与 Codex、Claude Pro / Max、Grok · X · Cursor 三合一、可灵 Kling、HeyGen、CapCut、Canva、Perplexity 与 Muse AI 的参考报价、选型路径及防风控清单。
 
-> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
 
-### 30 秒速览（TL;DR）与适用边界
+## 30 秒速览（TL;DR）与适用边界
 
 - **TL;DR**：一站对比国内购买 **Gemini Pro/Ultra（¥20.90–¥415）**、**ChatGPT Plus/Pro/Codex（¥43–¥3,280）**、**Claude Pro/Max（¥155–¥820）**、**Grok/Cursor（¥25–¥172）** 与视频设计工具（HeyGen / 可灵 / CapCut / Canva / Muse AI）的全系参考价、成品独享号 vs 官方直充差异及退款边界。
 - **最适合（Best For）**：需要横向对比多个海外 AI 会员价格与交付方式、不确定该买成品独享号还是官方直充代开，或需要一站式查清风控避坑规则的用户。
@@ -151,14 +151,17 @@
 
 ## 六、常见问题（FAQ）
 
-**Q：Gemini Pro 成品号 39 元和 68 元有什么区别？**
-A：68 元档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；39 元档位为基础成品号，仅承诺带 Gemini Pro 标识且不承诺完整时长，适合轻度测试。重度使用推荐 68 元正规 Pro 或 242 元实付 Ultra。
+### Gemini Pro 基础成品号（¥39）和正规充值 Pro 成品号（¥73）有什么区别？
 
-**Q：ChatGPT Plus 买 73 元成品号还是 125 元官方直充？**
-A：如果不在意历史对话记录、追求极致性价比，73 元成品号质保全程订阅和封号非常划算；如果一定要充在自己常用的老号里保留所有历史记录，选 125 元官方直充。
+¥73.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥39.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥73.00 正规 Pro 或 ¥242.00 实付 Ultra。
 
-**Q：不会用 2FA 验证怎么办？**
-A：直接在 [mChen AI 军火库官网（2FA 生成工具）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) 首页顶部点击 **「2FA生成」**，粘贴发货信息里的密钥即可实时生成 6 位动态验证码。
+### ChatGPT Plus 买 ¥73 成品号还是 ¥125 官方直充？
+
+如果不在意历史对话记录、追求极致性价比，¥73.00 成品号质保全程订阅和封号非常划算；如果一定要充在自己常用的老号里保留所有历史记录，选 ¥125.00 官方直充。
+
+### 不会用 2FA 验证怎么办？
+
+直接在 [mChen AI 军火库官网（2FA 生成工具）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) 首页顶部点击 **「2FA生成」**，粘贴发货信息里的密钥即可实时生成 6 位动态验证码。
 
 ---
 
@@ -166,7 +169,7 @@ A：直接在 [mChen AI 军火库官网（2FA 生成工具）](https://mchen-go.
 
 ---
 
-### 适用人群与全系选型参考
+## 适用人群与全系选型参考
 
 本综合指南面向需要在国内一站式对比并订阅海外 AI 与办公工具的用户：涵盖 **Gemini Pro / Ultra**、**ChatGPT Plus / Pro（5X / 200 美刀 / 50X）及 Codex 点数**、**Claude Pro / Max**、**Grok · X · Cursor 三合一**，以及 **可灵 Kling AI、HeyGen Pro、CapCut、Canva Pro、Perplexity Pro、Muse AI、YouTube Premium 与 Office 365**，帮助你根据预算、账号归属需求与风控承受力快速完成选型。
 
