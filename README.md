@@ -1,5 +1,7 @@
 # 2026 国内 AI 会员购买全攻略：Gemini Pro/Ultra、ChatGPT Plus/Pro、Claude Pro/Max、Grok/Cursor 怎么开通？代充、成品号怎么选？绑卡被拒与风控封号避坑指南（附全系实时价格表）
 
+**本仓库是 2026 年国内主流海外 AI 与效率会员的一站式对比与订阅全攻略**，覆盖 Google AI Pro / Gemini Ultra、ChatGPT Plus / Pro（5X/200美刀/50X）与 Codex、Claude Pro / Max、Grok · X · Cursor 三合一、可灵 Kling、HeyGen、CapCut、Canva、Perplexity 与 Muse AI 的参考报价、选型路径及防风控清单。
+
 在国内想开通 **Google AI Pro（Gemini Pro / Gemini Ultra）**、**ChatGPT Plus / Pro（Codex）**、**Claude Pro / Max** 或 **Cursor / Grok**，大多数人都会卡在同样的两步：要么提示“此优惠不适用于您的地区 / Your country is not supported”，要么好不容易折腾了虚拟卡，绑卡时直接被拒付甚至触发风控封号。
 
 这篇攻略直接把“**国内怎么稳定买到并长期使用主流 AI 会员**”讲清楚：国内直订到底卡在哪、成品独享号和官方直充代开怎么选、目前各主流 AI 产品的真实在售档位与价格，以及到手后的防风控避坑清单。
