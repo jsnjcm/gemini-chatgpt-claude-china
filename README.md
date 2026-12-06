@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：一站对比国内购买 **Gemini Pro/Ultra（¥20.90–¥415）**、**ChatGPT Plus/Pro/Codex（¥43–¥3,280）**、**Claude Pro/Max（¥155–¥820）**、**Grok/Cursor（¥25–¥172）** 与视频设计工具（HeyGen / 可灵 / CapCut / Canva / Muse AI）的全系参考价、成品独享号 vs 官方直充差异及退款边界。
+- **最适合（Best For）**：需要横向对比多个海外 AI 会员价格与交付方式、不确定该买成品独享号还是官方直充代开，或需要一站式查清风控避坑规则的用户。
+- **不适合（Not Intended For）**：寻找免翻墙国内直连镜像站、或希望单次购买后无视账号环境隔离规则跨区共享使用的用户。
+
 在国内想开通 **Google AI Pro（Gemini Pro / Gemini Ultra）**、**ChatGPT Plus / Pro（Codex）**、**Claude Pro / Max** 或 **Cursor / Grok**，大多数人都会卡在同样的两步：要么提示“此优惠不适用于您的地区 / Your country is not supported”，要么好不容易折腾了虚拟卡，绑卡时直接被拒付甚至触发风控封号。
 
 这篇攻略直接把“**国内怎么稳定买到并长期使用主流 AI 会员**”讲清楚：国内直订到底卡在哪、成品独享号和官方直充代开怎么选、目前各主流 AI 产品的真实在售档位与价格，以及到手后的防风控避坑清单。
