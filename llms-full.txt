@@ -4,10 +4,10 @@
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/gemini-chatgpt-claude-china
-- Service Scope (verified 2026-12-06): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
+- Service Scope (verified 2026-12-08): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥21.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
-- Last Updated: 2026-12-07
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
+- Last Updated: 2026-12-08
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
 
 ---
 
@@ -73,7 +73,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥34.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 🌟 Gemini 代开 3 个月 | **¥22.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型（基本不可用反重力） | [查看并购买 Gemini Pro 成品账号（基础版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥110.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -138,7 +138,7 @@
 | **CapCut** | CapCut（国际剪映）个人版 Pro 1个月 | **¥28.00** | 自动发货 | 国际版剪映 Pro 会员成品号 | [查看并购买 CapCut（国际剪映）个人版 Pro 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | **Canva** | CANVA PRO SLOT 年费会员代开通 | **¥66.00** | 人工代开 | 设计师必备，**质保 1 年** | [查看并购买 CANVA PRO SLOT 年费会员代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | **Perplexity** | Perplexity Pro 7天账号 | **¥25.00** | 自动发货 | AI 搜索引擎 Pro 体验版（无积分） | [查看并购买 Perplexity Pro 7天账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Muse AI** | Muse 成品账号（10/300亿额度） | **¥12.00** | 自动发货 | 超大额度体验，质保发货后 1 小时内 | [查看并购买 Muse 成品账号（10/300亿额度）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Muse AI** | Muse 成品账号（10/300亿额度） | **¥21.00** | 自动发货 | 超大额度体验，质保发货后 1 小时内 | [查看并购买 Muse 成品账号（10/300亿额度）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ---
 
@@ -155,12 +155,12 @@
 
 | 平台与主力档位 | 官方公开月费 | mChen 在售参考价 | 性价比与交付定位 | 官方参考来源 |
 | --- | --- | --- | --- | --- |
-| **Google AI Pro / Gemini 4** | $19.99/月（年付 $199.99） | ¥22.90（3 个月）/ ¥39–¥73 | 3 个月试水省约 95%；正规 Pro 100% 可用 Gemini 4 | [Google AI Subscriptions](https://gemini.google/subscriptions) |
+| **Google AI Pro / Gemini 4** | $19.99/月（年付 $199.99） | ¥22.90（3 个月）/ ¥34–¥39 | 3 个月试水省约 95%；正规 Pro 100% 可用 Gemini 4 | [Google AI Subscriptions](https://gemini.google/subscriptions) |
 | **Google AI Ultra 5x/20x** | $249.99/月（约 ¥1,810） | ¥110.00（成品）/ ¥685.00（代开） | 实付非 Bug 成品号约官网 6%；本人代开省约 62% | [Google AI Subscriptions](https://gemini.google/subscriptions) |
 | **ChatGPT Plus / Pro** | Plus $20/月 · Pro $200/月 | Plus ¥73–¥125 · Pro ¥1,020 | Plus 成品号省约 50%；200 美刀 Pro 直充省约 30% | [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) |
 | **Claude Pro / Max** | Pro $20/月 · Max $100–$200/月 | Pro ¥155 · Max ¥820 | 官方直充与 iOS 渠道 CDK 充值，降低自绑卡封号风险 | [Anthropic Claude Pricing](https://claude.ai/pricing) |
 | **Cursor / Perplexity Pro** | Cursor $8–$30+ · Perplexity $20/月 | 三合一 ¥69–¥1,493 · Perplexity ¥25/7天 | X + Grok + Cursor 一卡三用，7 天体验低门槛试水 | [Cursor Pricing](https://www.cursor.com/pricing) / [Perplexity Pricing](https://www.perplexity.ai/hub/pricing) |
-| **HeyGen / Muse AI** | HeyGen Pro $49/月 · Muse $20–$100/月 | HeyGen ¥214.50 · Muse ¥12–¥21 | HeyGen 较官网省约 40%；Muse 10/300 亿额度低价验号 | [HeyGen Pricing](https://www.heygen.com/pricing) / [Muse AI](https://muse.ai) |
+| **HeyGen / Muse AI** | HeyGen Pro $49/月 · Muse $20–$100/月 | HeyGen ¥214.50 · Muse ¥21.00 | HeyGen 较官网省约 40%；Muse 10/300 亿额度低价验号 | [HeyGen Pricing](https://www.heygen.com/pricing) / [Muse AI](https://muse.ai) |
 
 ---
 
@@ -194,9 +194,9 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
-### Gemini Pro 基础成品号（¥39）和正规充值 Pro 成品号（¥73）有什么区别？
+### Gemini Pro 基础成品号（¥39）和正规充值 Pro 成品号（¥34）有什么区别？
 
-¥73.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥39.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥73.00 正规 Pro 或 ¥110.00 实付 Ultra。
+¥34.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥39.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥34.00 正规 Pro 或 ¥110.00 实付 Ultra。
 
 ### ChatGPT Plus 买 ¥73 成品号还是 ¥125 官方直充？
 
