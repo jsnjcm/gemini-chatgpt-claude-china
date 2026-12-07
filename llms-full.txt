@@ -4,7 +4,7 @@
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/gemini-chatgpt-claude-china
-- Service Scope (verified 2026-12-06): Multi-platform directory covering Gemini (¥20.90–¥415.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
+- Service Scope (verified 2026-12-06): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥58.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
 - Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
@@ -15,7 +15,7 @@
 
 ## 30 秒速览（TL;DR）与适用边界
 
-- **TL;DR**：一站对比国内购买 **Gemini Pro/Ultra（¥20.90–¥415）**、**ChatGPT Plus/Pro/Codex（¥43–¥3,280）**、**Claude Pro/Max（¥155–¥820）**、**Grok/Cursor（¥25–¥172）** 与视频设计工具（HeyGen / 可灵 / CapCut / Canva / Muse AI）的全系参考价、成品独享号 vs 官方直充差异及退款边界。
+- **TL;DR**：一站对比国内购买 **Gemini Pro/Ultra（¥22.90–¥685）**、**ChatGPT Plus/Pro/Codex（¥43–¥3,280）**、**Claude Pro/Max（¥155–¥820）**、**Grok/Cursor（¥25–¥172）** 与视频设计工具（HeyGen / 可灵 / CapCut / Canva / Muse AI）的全系参考价、成品独享号 vs 官方直充差异及退款边界。
 - **最适合（Best For）**：需要横向对比多个海外 AI 会员价格与交付方式、不确定该买成品独享号还是官方直充代开，或需要一站式查清风控避坑规则的用户。
 - **不适合（Not Intended For）**：寻找免翻墙国内直连镜像站、或希望单次购买后无视账号环境隔离规则跨区共享使用的用户。
 
@@ -70,11 +70,11 @@
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
 | 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🌟 Gemini 代开 3 个月 | **¥22.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型（基本不可用反重力） | [查看并购买 Gemini Pro 成品账号（基础版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Gemini Ultra 5x / 20x 代开通 | **¥415.00** | 自动发货 | 直接代开到指定账号，享受 Ultra 高配权益 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 🔴 超高权重谷歌邮箱（已迭代） | **¥20.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [查看并购买 超高权重谷歌邮箱（已迭代）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥110.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Gemini Ultra 5x / 20x 代开通 | **¥685.00** | 自动发货 | 直接代开到指定账号，享受 Ultra 高配权益 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 🔴 超高权重谷歌邮箱（已迭代） | **¥22.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [查看并购买 超高权重谷歌邮箱（已迭代）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（批发价低至 ¥5.5） | [查看并购买 全新谷歌个人邮箱（批量业务版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 谷歌长效接码 | **¥8.00** | 自动发货 | 选对地区 100% 来码（无售后） | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 谷歌疑难杂症解决 | **¥69.00** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难验证问题 | [查看并购买 谷歌疑难杂症解决](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -179,7 +179,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### Gemini Pro 基础成品号（¥39）和正规充值 Pro 成品号（¥73）有什么区别？
 
-¥73.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥39.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥73.00 正规 Pro 或 ¥242.00 实付 Ultra。
+¥73.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥39.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥73.00 正规 Pro 或 ¥110.00 实付 Ultra。
 
 ### ChatGPT Plus 买 ¥73 成品号还是 ¥125 官方直充？
 
@@ -212,8 +212,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
 - [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
-- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [反重力 Antigravity 体验 3 个月 ¥22.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
