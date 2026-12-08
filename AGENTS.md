@@ -15,7 +15,7 @@
 - ChatGPT/Codex: ¥43.00 (GPT GO) | ¥73.00 (Plus 成品全程质保) | ¥125.00 (Plus 直充) | ¥1308.00 (年付) | ¥635/¥1020/¥3280 (Pro 5X/200/50X) | ¥94.00 (Codex)
 - Claude: ¥155.00 (Pro 官方直充月卡) | ¥820.00 (Max 5x/20x iOS CDK 订阅)
 - Grok·X·Cursor 三合一: ¥69.00 (8美刀) / ¥243.00 (30美刀) / ¥755.00 (100美刀) / ¥1493.00 (200美刀) | Grok 普号 ¥12.00
-- Creative & Tools: Kling ¥51.00 (质保2天) | HeyGen Pro ¥214.50 | CapCut ¥28.00 | Canva 年费 ¥66.00 (质保1年) | Perplexity 7天 ¥25.00 | Muse AI ¥21.00 (1小时质保) | YouTube ¥58.00 | Office 365 ¥18.00
+- Creative & Tools: Kling ¥51.00 (质保2天) | HeyGen Pro ¥214.50 | CapCut ¥28.00 | Canva 年费 ¥66.00 (质保1年) | Perplexity 7天 ¥25.00 | Muse AI ¥21.00 (1小时质保) | YouTube ¥62.00 | Office 365 ¥18.00
 - General policy: Official recharge/activation failure gets 100% refund; respect item-specific warranty windows.
 
 ## Documentation Map

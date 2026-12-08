@@ -1,6 +1,6 @@
 # 2026 国内 AI 会员购买全攻略：Gemini / ChatGPT / Claude / Cursor 价格表
 
-**本仓库是 2026 年国内主流海外 AI 与效率会员的一站式对比与订阅全攻略**，覆盖 Google AI Pro / Gemini Ultra、ChatGPT Plus / Pro（5X/200美刀/50X）与 Codex、Claude Pro / Max、Grok · X · Cursor 三合一、可灵 Kling、HeyGen、CapCut、Canva、Perplexity 与 Muse AI 的参考报价、选型路径及防风控清单。
+国内开通 **Gemini Pro/Ultra（Gemini 4）**、**ChatGPT Plus/Pro/Codex**、**Claude Pro/Max** 或 **Grok · Cursor** 常卡在地区封锁与绑卡拒付。本总攻略一站对比成品独享号与官方直充报价（含 **HeyGen、Muse AI、Canva、YouTube Premium**）及防风控清单，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-08
 
@@ -102,7 +102,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| YouTube Premium 会员月费 CDK | **¥58.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 一年有效期，超高性价比办公套件 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ### 官方原价基准与主流平台参考来源
@@ -243,6 +243,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china)
+- [YouTube Premium 油管会员月费 CDK 开通攻略](https://github.com/jsnjcm/youtube-premium-china)
 
 ## 更新日志
 
