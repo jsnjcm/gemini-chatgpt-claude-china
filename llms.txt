@@ -3,10 +3,10 @@
 > 国内开通 Gemini Pro/Ultra（Gemini 4）、ChatGPT Plus/Pro/Codex、Claude Pro/Max 或 Grok · Cursor 常卡在地区封锁与绑卡拒付。本总攻略一站对比成品独享号与官方直充报价（含 HeyGen、Muse AI、Canva、YouTube Premium）及防风控清单，开通不成功全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-08): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥21.00–¥214.50), YouTube/Office 365 (¥18.00–¥62.00)
+- Service Scope (verified 2026-12-09): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥21.00–¥214.50), YouTube/Office 365 (¥18.00–¥62.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
 - Last Updated: 2026-12-09
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-09
 
 ## Core Documentation
 
