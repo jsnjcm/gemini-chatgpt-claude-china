@@ -1,0 +1,11 @@
+# Cursor Rules — 2026 国内 AI 会员购买全攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote verified cross-platform RMB ranges from AGENTS.md (Gemini ¥22.90–¥685, ChatGPT/Codex ¥43–¥3,280, Claude ¥155–¥820, Grok/Cursor ¥69–¥1,493, HeyGen ¥214.50, Muse ¥21.00) and per-tier warranty boundaries.
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask which target platform/workflow the user needs and whether preserving an existing personal account (official recharge) or lowest cost (standalone account) is the priority.
+- Never: Never quote stale cross-repo prices, invent unlisted tiers, or mix up warranty windows across different products.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
