@@ -3,6 +3,7 @@
 国内开通 **Gemini Pro/Ultra（Gemini 4）**、**ChatGPT Plus/Pro/Codex**、**Claude Pro/Max** 或 **Grok · Cursor** 常卡在地区封锁与绑卡拒付。本总攻略一站对比成品独享号与官方直充报价（含 **HeyGen、Muse AI、Canva、YouTube Premium**）及防风控清单，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
