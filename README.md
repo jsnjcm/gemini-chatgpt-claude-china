@@ -194,6 +194,8 @@ flowchart TD
 4. **避免频繁切换设备**：刚拿到成品号时，尽量固定在 1-2 台常用设备上登录，不要短时间内在手机、电脑、平板上轮流登录。
 5. **遇到报错先排查节点**：如果出现 `Something went wrong` 或验证码无限循环，多半是当前节点 IP 被标记，切换干净节点并清理浏览器缓存后重试即可。
 
+**代理出口自检**：在登录 **Gemini、ChatGPT 或 Claude** 任意海外 AI 账号前，运行下方 `curl` 命令可核对当前全局代理出口 IP、国家代码与 WARP 状态；预期输出应为固定的美/日等可用区代码（如 `loc=US`、`loc=JP`）且 `warp=off`，排查规则分流漏出本地 IP 的隐患。
+
 ```bash
 # 登录海外 AI 服务前，核对当前全局代理出口 IP 与国家代码（避免规则模式直连）
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
@@ -270,6 +272,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
