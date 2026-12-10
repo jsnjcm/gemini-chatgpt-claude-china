@@ -132,6 +132,7 @@
 - [AI 会员买成品独享号还是官方直充代开？怎么选不踩坑](#ai-会员买成品独享号还是官方直充代开怎么选不踩坑)
 - [下单前有哪些注意事项？防踩坑与退款规则](#下单前有哪些注意事项防踩坑与退款规则)
 - [AI 账号到手后怎么防封号？防风控避坑清单](#ai-账号到手后怎么防封号防风控避坑清单)
+- [全系海外 AI 会员支持哪些平台、客户端与网络环境？兼容矩阵](#全系海外-ai-会员支持哪些平台客户端与网络环境兼容矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [不同预算怎么选全系 AI 会员？适用人群与选型参考](#不同预算怎么选全系-ai-会员适用人群与选型参考)
 - [相关推荐](#相关推荐)
@@ -200,6 +201,19 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="compatibility"></a>
+## 全系海外 AI 会员支持哪些平台、客户端与网络环境？兼容矩阵
+
+跨平台选型时，不同服务对客户端与静态住宅代理地区的要求差异明显；下表按平台汇总全系在售品类的环境兼容规范：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Gemini / Antigravity 系列（¥22.90–¥685） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅 IP（全局代理）+ 独立 Chrome Profile | 覆盖 ¥22.90 尝鲜、¥34 正规 Pro 与 ¥110/¥685 实付 Ultra |
+| Claude Pro / Max 系列（¥155 / ¥820） | claude.ai Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（全局覆盖 `api.anthropic.com`） | 严禁香港节点与共享机场；支持充入本人账号 |
+| ChatGPT / Codex 系列（¥43–¥3,280） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日干净静态住宅节点 + 官网「2FA生成」取码首登 | Plus 成品 ¥73 全程质保，官方直充 ¥125 质保 30 天 |
+| Grok·X·Cursor（¥69–¥1,493）与 Perplexity（¥25） | X Web/App、Grok、Cursor IDE、Perplexity Pro 联网检索 | 稳定海外全局代理（避免多账号同 IP 串号关联） | 三合一覆盖 Grok/X/Cursor，Perplexity 含 7 天体验 |
+| 创作与效率工具（HeyGen / Muse / Kling / CapCut / Canva / YouTube / Office 365） | 各平台 Web 工作台及对应 iOS / Android / 桌面端 | 海外静态节点（Canva/YouTube 需匹配兑换地区与付款资料地区） | 按商品质保窗口验号（如 Muse 1 小时首登、Kling 2 天、Canva 1 年） |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -256,6 +270,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
