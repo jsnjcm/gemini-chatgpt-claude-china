@@ -7,7 +7,7 @@
 - **Scope**: Master cross-platform directory and pricing table covering Gemini, ChatGPT/Codex, Claude, Grok/X/Cursor, Perplexity, HeyGen, Muse AI, Kling, CapCut, Canva, YouTube Premium, and Office 365.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-chatgpt-claude-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-09`
+- **Last Verified**: `2026-12-10`
 
 ## Verified Pricing & Warranty Invariants
 
