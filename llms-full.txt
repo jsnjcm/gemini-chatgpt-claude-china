@@ -18,7 +18,7 @@
 ## 30 秒速览（TL;DR）与适用边界
 
 - **TL;DR**：一站对比国内购买 **Gemini Pro/Ultra（¥22.90–¥685）**、**ChatGPT Plus/Pro/Codex（¥43–¥3,280）**、**Claude Pro/Max（¥155–¥820）**、**Grok/Cursor（¥25–¥172）** 与视频设计工具（HeyGen / 可灵 / CapCut / Canva / Muse AI）的全系参考价、成品独享号 vs 官方直充差异及退款边界。
-- **最适合（Best For）**：需要横向对比多个海外 AI 会员价格与交付方式、不确定该买成品独享号还是官方直充代开，或需要一站式查清风控避坑规则的用户。
+- **最适合（Best For）**：需要横向对比多个海外 AI 会员价格与交付方式、不确定该买成品独享号还是官方直充代开，或需要集中核对风控避坑与退款规则的用户。
 - **不适合（Not Intended For）**：寻找免翻墙国内直连镜像站、或希望单次购买后无视账号环境隔离规则跨区共享使用的用户。
 - **退款与质保底线**：平台或渠道原因开通失败/未发货 **100% 原路全额退款**；买家错拍或退单未使用卡密扣 **10%** 手续费；具体质保边界按档位执行（GPT Plus 成品全程质保、直充 30 天、Canva 年费 1 年、可灵 2 天、Muse AI 1 小时首登、3 个月体验仅开通无售后）。
 
@@ -65,7 +65,7 @@
 | ChatGPT 年付 PLUS 会员官方代充值 | **¥1308.00** | 自动发货 | 一步到位年付，省去每月续费麻烦 | [查看并购买 ChatGPT 年付 PLUS 会员官方代充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT 5X（100美刀）官方充值 | **¥635.00** | 自动发货 | Pro 额度翻倍，适合高频重度用户 | [查看并购买 ChatGPT 5X（100美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT 200 美刀官方充值 | **¥1020.00** | 自动发货 | 官方高配档位，开发者与科研主力 | [查看并购买 ChatGPT 200 美刀官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| 最新 ChatGPT 50X（500美刀）官方充值 | **¥3280.00** | 人工代充 | 顶级超大容量官方充值 | [查看并购买 最新 ChatGPT 50X（500美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| 最新 ChatGPT 50X（500美刀）官方充值 | **¥3280.00** | 人工代充 | 官方 /月 档超大容量算力充值 | [查看并购买 最新 ChatGPT 50X（500美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT Codex 点数充值 | **¥94.00** | 自动发货 | 下单后获取卡密自助充值 | [查看并购买 ChatGPT Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | CodeX 实卡接码 | **¥15.00** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [查看并购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，适合个人长期使用，质保首登，带快速取件地址 | [查看并购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -74,7 +74,7 @@
 
 ### 3. Claude 全系（Claude Pro / Claude Max 5x & 20x）
 
-写代码与长文本公认天花板，支持官方直充与 iOS 渠道 CDK 自动充值：
+适合长上下文代码重构与技术写作，支持官方直充（¥155.00）与 iOS 渠道 CDK 自动充值（¥820.00）：
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
 | YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 一年有效期，超高性价比办公套件 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 12 个月有效期，含多端 Office 激活与云盘空间 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 ### 官方原价基准与主流平台参考来源
 
@@ -242,7 +242,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### ChatGPT Plus 买 ¥73 成品号还是 ¥125 官方直充？
 
-如果不在意历史对话记录、追求极致性价比，¥73.00 成品号质保全程订阅和封号非常划算；如果一定要充在自己常用的老号里保留所有历史记录，选 ¥125.00 官方直充。
+如果不需要保留旧号对话记录且优先控制首月预算，¥73.00 成品号质保全程订阅与封号；如果一定要充在自己常用的老号里保留所有历史记录，选 ¥125.00 官方直充。
 
 ### 不会用 2FA 验证怎么办？
 
@@ -264,7 +264,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 不同预算怎么选全系 AI 会员？适用人群与选型参考
 
-本综合指南面向需要在国内一站式对比并订阅海外 AI 与办公工具的用户：涵盖 [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)（**¥22.90–¥685**）、[ChatGPT Plus / Pro / Codex 国内充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)（**¥43–¥3,280**）、[Claude Pro / Max 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)（**¥155–¥858**）、**Grok · X · Cursor 三合一**，以及 **可灵 Kling AI、HeyGen Pro、CapCut、Canva Pro、Perplexity Pro、Muse AI、[YouTube Premium 月费 CDK 开通攻略](https://github.com/jsnjcm/youtube-premium-china) 与 Office 365**，帮助你根据预算、账号归属需求与风控承受力快速完成选型。
+本综合指南面向需要在国内横向对比并订阅海外 AI 与办公工具的用户：涵盖 [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)（**¥22.90–¥685**）、[ChatGPT Plus / Pro / Codex 国内充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)（**¥43–¥3,280**）、[Claude Pro / Max 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)（**¥155–¥858**）、**Grok · X · Cursor 三合一**，以及 **可灵 Kling AI、HeyGen Pro、CapCut、Canva Pro、Perplexity Pro、Muse AI、[YouTube Premium 月费 CDK 开通攻略](https://github.com/jsnjcm/youtube-premium-china) 与 Office 365**，帮助你根据预算、账号归属需求与风控承受力快速完成选型。
 
 <a id="related"></a>
 ## 相关推荐
