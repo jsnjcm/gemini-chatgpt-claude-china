@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-10): Multi-platform directory covering Gemini (¥22.90–¥685.00), ChatGPT/Codex (¥15.00–¥3280.00), Claude (¥155.00–¥820.00), Grok/X/Cursor (¥12.00–¥1493.00), Video/Design AI (¥21.00–¥214.50), YouTube/Office 365 (¥18.00–¥62.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
@@ -28,3 +28,4 @@
 - [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): High-quota Muse AI trial account guide.
 - [YouTube Premium 国内开通攻略](https://github.com/jsnjcm/youtube-premium-china): Monthly CDK ad-free & YouTube Music guide (¥62.00).
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
