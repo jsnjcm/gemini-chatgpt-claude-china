@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): Multi-platform directory covering Gemini (¥22.90–¥661.00), ChatGPT/Codex (¥13.00–¥3066.00), Claude (¥136.00–¥786.00), Grok/X/Cursor (¥12.00–¥1466.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥62.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [2026 国内 AI 会员购买全攻略总目录 GitHub 主页](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [2026 国内 AI 会员全系价格表与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
