@@ -1,8 +1,8 @@
 # 2026 China AI Subscriptions Master Guide: Gemini, ChatGPT, Claude & Cursor
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 Side-by-side RMB pricing and risk-control playbook for subscribing to **Gemini Pro/Ultra (¥22.90–¥661)**, **ChatGPT Plus/Pro/Codex (¥39–¥3,066)**, **Claude Pro/Max (¥136–¥786)**, **Grok · X · Cursor (¥65–¥1,466)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, **Canva/Kling/CapCut/Perplexity**, and **YouTube Premium (¥62.00)** via Alipay/WeChat, with **100% full refunds** on activation failure.
 
@@ -62,30 +62,30 @@ Platform or channel failures receive a **100% full refund**. Buyer-side mistakes
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [gemini-pro-ultra-china](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [gemini-3months-antigravity-china](https://github.com/jsnjcm/gemini-3months-antigravity-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [claude-pro-max-china](https://github.com/jsnjcm/claude-pro-max-china)
-- [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china)
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
-- [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china)
-- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
-- [muse-ai-china](https://github.com/jsnjcm/muse-ai-china)
-- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
-- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
+- [ChatGPT Plus / Pro / Codex China Recharge & Account Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-china)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
+- [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
+- [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **OpenAI / ChatGPT 官方参考**：[OpenAI ChatGPT 定价页](https://openai.com/chatgpt/pricing) ｜ [OpenAI 帮助与账单中心](https://help.openai.com/) ｜ [OpenAI 服务状态](https://status.openai.com/)
-- **Anthropic / Claude 官方参考**：[Claude 官方定价文档](https://platform.claude.com/docs/en/pricing) ｜ [Claude 官方支持中心](https://support.claude.com/en/)
-- **Google / Gemini / Antigravity 官方参考**：[Google AI 订阅页](https://gemini.google/subscriptions) ｜ [Google Antigravity 官网](https://antigravity.google/) ｜ [Google Payments 账单中心](https://payments.google.com/) ｜ [Google Cloud 状态页](https://status.cloud.google.com/)
-- **xAI Grok / Cursor / HeyGen / Muse / YouTube 官方参考**：[Cursor 定价页](https://cursor.com/pricing) ｜ [xAI Grok](https://x.ai/grok) ｜ [HeyGen 定价页](https://www.heygen.com/pricing) ｜ [Muse AI](https://muse.ai) ｜ [YouTube Premium](https://www.youtube.com/premium)
-- **实时库存与代理边界真值源**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **OpenAI / ChatGPT Official Reference**: [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) | [OpenAI Help Center](https://help.openai.com/) | [OpenAI Status](https://status.openai.com/)
+- **Anthropic / Claude Official Reference**: [Claude Developer & Subscription Pricing](https://platform.claude.com/docs/en/pricing) | [Claude Support Center](https://support.claude.com/en/)
+- **Google / Gemini / Antigravity Official Reference**: [Google AI Subscriptions](https://gemini.google/subscriptions) | [Google Antigravity](https://antigravity.google/) | [Google Payments](https://payments.google.com/) | [Google Cloud Status](https://status.cloud.google.com/)
+- **xAI Grok / Cursor / HeyGen / Muse / YouTube Official Reference**: [Cursor Pricing](https://cursor.com/pricing) | [xAI Grok](https://x.ai/grok) | [HeyGen Pricing](https://www.heygen.com/pricing) | [Muse AI](https://muse.ai) | [YouTube Premium](https://www.youtube.com/premium)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
