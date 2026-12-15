@@ -1,7 +1,7 @@
 # 2026 China AI Subscriptions Master Guide: Gemini, ChatGPT, Claude & Cursor
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 Side-by-side RMB pricing and risk-control playbook for subscribing to **Gemini Pro/Ultra (¥22.90–¥661)**, **ChatGPT Plus/Pro/Codex (¥39–¥3,066)**, **Claude Pro/Max (¥136–¥786)**, **Grok · X · Cursor (¥65–¥1,466)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, **Canva/Kling/CapCut/Perplexity**, and **YouTube Premium (¥62.00)** via Alipay/WeChat, with **100% full refunds** on activation failure.
@@ -40,6 +40,30 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **Google AI Pro / Ultra**: $19.99/mo & $249.99/mo vs. **¥22.90–¥54** Pro and **¥366–¥661** Ultra.
 - **OpenAI ChatGPT Plus / Pro**: $20/mo & $200/mo vs. **¥77–¥115** Plus and **¥996** Pro $200.
 - **Anthropic Claude Pro / Max**: $20/mo & $100–$200/mo vs. **¥136** Pro and **¥786** Max.
+
+<a id="comparison"></a>
+## Dedicated Account vs Official Top-Up vs Starter Account + SMS
+
+Buy a **Dedicated Account** (such as **¥77.00 GPT Plus** or **¥54.00 Official-Paid Gemini Pro**) when you want instant auto-delivery without card binding. Choose **Official Top-Up / CDK** (**¥115.00 GPT Plus**, **¥136.00 Claude Pro**, **¥786.00 Claude Max**, **¥661.00 Gemini Ultra**) when preserving personal history on your own existing account is mandatory.
+
+| Fulfillment Path | Best-Fit Buyer | Core Advantage | Key Operational Requirement |
+| --- | --- | --- | --- |
+| **Dedicated Ready Account** | Users wanting plug-and-play access without registration friction | Auto-delivered, dedicated quota, password/2FA changeable | Maintain a clean, single-region static residential IP |
+| **Official Top-Up / iOS CDK** | Long-term users keeping existing chats, memory & projects | Applied directly to your own account with full ownership | Existing account must have clean standing (no prior bans) |
+| **High-Trust Starter + Physical SMS** | Advanced teams needing long-term clean base accounts | High account trust score; low risk for future self-billing | Requires compatible static residential proxy during setup |
+
+<a id="compatibility"></a>
+## Cross-Platform AI Membership Compatibility Matrix
+
+Each AI vendor enforces distinct regional rules—especially Anthropic's strict ban on Hong Kong exits and OpenAI/Google's residential-IP checks. Match your proxy region and client setup using the matrix below before purchasing.
+
+| Platform Family | Supported Clients & Models | Recommended Proxy & Environment | Warranty & Key Benchmark |
+| --- | --- | --- | --- |
+| **Gemini / Antigravity (¥22.90–¥661)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | US/JP supported static residential IP (Global) + isolated Chrome profile | Covers ¥22.90 trial, ¥54 official-paid Pro & ¥366/¥661 Ultra |
+| **Claude Pro / Max (¥136 / ¥786)** | `claude.ai` Web, iOS/Android App, Claude Code CLI | Dedicated US/EU static residential IP covering `api.anthropic.com` | Strictly no HK nodes or shared airports; applied to own account |
+| **ChatGPT / Codex (¥39–¥3,066)** | ChatGPT Web/Desktop/App, Codex CLI, Pro 5X/200/50X | Clean US/JP static residential IP + in-site `2FA Generator` | Plus account ¥77 full-term warranty; top-up ¥115 30-day warranty |
+| **Grok · X · Cursor & Perplexity** | X Web/App, Grok, Cursor IDE, Perplexity Pro | Stable overseas global proxy (one account per IP/profile) | 3-in-1 bundle ¥65–¥1,466; Perplexity 7-day trial ¥25.00 |
+| **Creative & Utility Tools** | HeyGen Web, Muse AI Web, Kling, CapCut, Canva, YouTube, O365 | Clean overseas static IP (match CDK region on YouTube/Canva) | Item-specific windows (e.g., Muse 1h first-login, Kling 2-day) |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
