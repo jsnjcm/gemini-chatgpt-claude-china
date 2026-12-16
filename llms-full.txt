@@ -48,6 +48,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 以下为 **[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 于 **2026-12-16** 实时核验的 **Gemini / ChatGPT / Claude / Grok·Cursor / HeyGen / Muse / YouTube** 全系在售商品报价（支持微信支付宝与失败 100% 退款）：
 
+<a id="catalog-gemini"></a>
 ### 1. 谷歌 Gemini 全系（Gemini Pro / Ultra / 谷歌邮箱 / 接码）
 
 **谷歌 Gemini 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-16**，覆盖 **¥22.90** 三月体验、**¥54.00** Google AI Pro、**¥366–¥661** Ultra 高额度与 **¥44.50** 反重力扫码排查：
@@ -66,6 +67,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="catalog-chatgpt"></a>
 ### 2. ChatGPT / OpenAI 全系（Plus / Pro / GO / Codex）
 
 **OpenAI ChatGPT 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-16**，覆盖 **GPT Go（¥39.00）**、**Plus 成品号（¥77.00）**、**Plus 官方直充（¥115.00）**、**Pro 5X/200/50X（¥616–¥3,066）** 与 **Codex（¥88.50）**：
@@ -85,6 +87,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="catalog-claude"></a>
 ### 3. Claude 全系（Claude Pro / Claude Max 5x & 20x）
 
 **Anthropic Claude 全系** 支持长上下文代码重构与 **Claude Code CLI** 开发，**mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 提供 **Claude Pro 官方直充（¥136.00）** 与 **MAX 5x/20x iOS CDK（¥786.00）**，失败全额退款：
@@ -96,6 +99,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="catalog-grok-cursor"></a>
 ### 4. Grok · X（推特）· Cursor 三合一全系
 
 **Grok · X（推特）· Cursor 三合一月卡** 支持一次订阅同时解锁三款高需求工具，**mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 提供 **¥65.00–¥1,466.00** 四档月卡及 **¥12.00** GROK 普号：
@@ -110,6 +114,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="catalog-video-design"></a>
 ### 5. 视频、设计与效率 AI 工具（可灵 / Heygen / CapCut / Canva / Perplexity / Muse）
 
 国内创作者无需海外信用卡即可选购可灵 AI（¥51）、HeyGen Pro（¥214.50）、CapCut Pro（¥28）、Canva Pro 年费（¥66 质保 1 年）、Perplexity Pro（¥25）与 Muse AI 成品号（¥12），覆盖视频生成、数字人口型同步与 AI 联网检索。
@@ -125,6 +130,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ---
 
+<a id="catalog-office-streaming"></a>
 ### 6. 海外生态与办公会员（YouTube / Microsoft）
 
 除大模型外，mChen AI 军火库同时覆盖 YouTube Premium 月费 CDK（¥62.00 自动发货）与 Microsoft Office 365 Plus 12 个月成品账号（¥18.00），解决日常流媒体去广告与正版办公套件订阅需求。
@@ -134,6 +140,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 12 个月有效期，含多端 Office 激活与云盘空间 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方原价基准与主流平台参考来源
 
 为便于核对 **mChen AI 军火库（mchenhub.me）** 人民币报价与海外官方直付成本，下表于 **2026-12-16** 汇总 OpenAI、Anthropic、Google、Cursor、HeyGen 与 YouTube 官方月费基准（按 1 USD ≈ 7.25 RMB 估算）：
@@ -214,6 +221,7 @@ flowchart TD
 
 ---
 
+<a id="howto-steps"></a>
 ### 全系海外 AI 会员三步下单与 2FA 首登流程
 
 全系海外 AI 会员统一遵循「美/日静态全局代理自检与 11 位手机号下单 → 站内订单查询提卡或对接代充 → 2FA 生成器首登验权」三步流程，避免跨区跳 IP 与撞库漏单风险。
@@ -260,14 +268,17 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：国内使用 Gemini（¥22.90–¥661）、ChatGPT/Codex（¥39–¥3,066）、Claude（¥136–¥786）与 Cursor/Grok 三合一（¥65–¥1,466）时，地域封锁与支付拒付多由卡段及共享 IP 引发。保持美/日静态全局代理、善用官网 2FA 工具并按各档质保边界下单，官方直充失败 100% 全额退款。
 
+<a id="faq-gemini-44-vs-54"></a>
 ### Gemini Pro 基础成品号（¥44）和正规充值 Pro 成品号（¥54）有什么区别？
 
 ¥54.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥44.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥54.00 正规 Pro 或 ¥366.00 实付 Ultra。
 
+<a id="faq-chatgpt-77-vs-115"></a>
 ### ChatGPT Plus 买 ¥77 成品号还是 ¥115 官方直充？
 
 如果不需要保留旧号对话记录且优先控制首月预算，¥77.00 成品号质保全程订阅与封号；如果一定要充在自己常用的老号里保留所有历史记录，选 ¥115.00 官方直充（完整对比见 [ChatGPT Plus / Pro 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china)）。
 
+<a id="faq-2fa-guide"></a>
 ### 不会用 2FA 验证怎么办？
 
 使用带二步验证的成品账号时，直接在 **[mChen AI 军火库官网（2FA 生成工具）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)** 首页顶部点击 **「2FA生成」** 并粘贴发货信息里的 TOTP 密钥，即可免装额外 App 秒取 6 位动态验证码完成登录。
@@ -276,10 +287,12 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 👉 **立即访问选购**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
+<a id="faq-country-blocked"></a>
 ### 提示 "Your country is not supported" 或 "此优惠不适用于您的地区" 怎么办？
 
 出现 `"Your country is not supported"` 或 `"此优惠不适用于您的地区"` 说明账号所在地区或当前出口 IP 未被服务商支持。请先切换干净的美国或日本静态住宅节点并开启浏览器全局代理，或直接选购成品独享号与官方代充方案，免去自行过地区与绑卡审核。
 
+<a id="faq-captcha-something-wrong"></a>
 ### 报错 "Something went wrong" 或无限人机验证码循环怎么排查？
 
 使用 ChatGPT、Claude 或 Gemini 时反复报错 `"Something went wrong"` 或陷入 Cloudflare 验证码死循环，90% 源于共享机场 IP 被拉黑。建议立即更换低复用率的静态住宅节点，新建独立 Chrome Profile 并清除目标站点 Cookie 后再重新登录。

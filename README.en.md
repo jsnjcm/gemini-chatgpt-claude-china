@@ -39,6 +39,7 @@ Verified on 2026-12-16 against live mchenhub.me inventory, the table below unifi
 | Perplexity Pro 7-Day / HeyGen Pro 1-Month | **¥25.00 / ¥214.50** | Auto / Manual | AI search trial & AI avatar video generation | [Order Perplexity Pro 7-Day / HeyGen Pro 1-Month](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Muse AI (10/300B Quota) / Kling / CapCut / Canva / YouTube / O365 | **¥12–¥66** | Auto / Manual | Muse ¥12 (1h login), CapCut ¥28, Kling ¥51, YouTube ¥62, Canva ¥66/yr, O365 ¥18/yr | [Order AI & Media Tools](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against official USD retail billing ($19.99–$249.99/mo), mchenhub.me cuts ChatGPT Plus Dedicated (¥77.00) by ~47%, Official-Paid Gemini Pro (¥54.00) by ~63%, Gemini Ultra Account (¥366.00) by ~80%, and Claude Pro Top-Up (¥136.00) below $20/mo (~¥145) with zero foreign-card declines.
@@ -85,10 +86,12 @@ Purchasing any AI subscription across mchenhub.me takes three verified steps as 
 
 Verified on 2026-12-16, these two policy answers resolve the core cross-platform buyer questions across mchenhub.me: weighing personal-account official top-ups against isolated dedicated accounts to protect primary emails, and applying the 100% platform-failure refund versus 10% buyer-error channel-fee rules across all 12+ SKUs.
 
+<a id="faq-topup-vs-account"></a>
 ### Personal top-up vs. dedicated account: which is safer?
 
 Verified on 2026-12-16, choose Official Top-Up (ChatGPT ¥115.00 with 16,000+ sold, Claude ¥136.00, Gemini Ultra ¥661.00) when preserving existing workspace data is essential. Pick Dedicated Accounts (ChatGPT ¥77.00, Gemini Pro ¥54.00, Muse ¥12.00) to isolate risk from your primary email.
 
+<a id="faq-refund-policy"></a>
 ### What is the standard refund policy?
 
 Under mchenhub.me invariants verified 2026-12-16, platform or channel activation failures receive a 100% full refund with zero fees. Buyer-side SKU mistakes or voluntary cancellations of unused keys deduct a 10% channel fee; consumable SMS and activation-only trials carry SKU-specific limits.
