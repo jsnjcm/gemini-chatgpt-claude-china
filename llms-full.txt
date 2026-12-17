@@ -72,7 +72,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="catalog-chatgpt"></a>
 ### 2. ChatGPT / OpenAI 全系（Plus / Pro / GO / Codex）
 
-**OpenAI ChatGPT 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-17**，覆盖 **GPT Go（¥39.00）**、**Plus 成品号（¥77.00）**、**Plus 官方直充（¥115.00）**、**Pro 5X/200/50X（¥616–¥3,066）** 与 **Codex（¥88.50）**：
+**OpenAI ChatGPT 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-17**，覆盖 **GPT Go（¥39.00）**、**Plus 成品号（¥77.00）**、**Plus 官方直充（¥115.00）**、**Pro 5X/200/50X（¥626–¥3,066）** 与 **Codex（¥88.50）**：
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | GPT PLUS 官方直充月卡 | **¥115.00** | 自动发货 | 官方正规直充到自己账号，**质保 30 天订阅** | [查看并购买 GPT PLUS 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | GPT GO 官方直充月卡 | **¥39.00** | 自动发货 | 真实付费开通，保证正规充值 | [查看并购买 GPT GO 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT 年付 PLUS 会员官方代充值 | **¥1236.00** | 自动发货 | 一步到位年付，省去每月续费麻烦 | [查看并购买 ChatGPT 年付 PLUS 会员官方代充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT 5X（100美刀）官方充值 | **¥616.00** | 自动发货 | Pro 额度翻倍，适合高频重度用户 | [查看并购买 ChatGPT 5X（100美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT 5X（100美刀）官方充值 | **¥626.00** | 自动发货 | Pro 额度翻倍，适合高频重度用户 | [查看并购买 ChatGPT 5X（100美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT 200 美刀官方充值 | **¥996.00** | 自动发货 | 官方高配档位，开发者与科研主力 | [查看并购买 ChatGPT 200 美刀官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 最新 ChatGPT 50X（500美刀）官方充值 | **¥3066.00** | 人工代充 | 官方 $500/月 档超大容量算力充值 | [查看并购买 最新 ChatGPT 50X（500美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT Codex 点数充值 | **¥88.50** | 自动发货 | 下单后获取卡密自助充值 | [查看并购买 ChatGPT Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
