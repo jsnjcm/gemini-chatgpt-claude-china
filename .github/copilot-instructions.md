@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 国内 AI 会员购买全攻略：Gemini / ChatGPT / Claude / Cursor 价格表
+# GitHub Copilot Instructions — Gemini / ChatGPT / Claude / Cursor 国内 AI 会员购买全攻略（2026 价格表）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
