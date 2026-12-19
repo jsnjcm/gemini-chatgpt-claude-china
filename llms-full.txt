@@ -56,14 +56,14 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="catalog-gemini"></a>
 ### 1. 谷歌 Gemini 全系（Gemini Pro / Ultra / 谷歌邮箱 / 接码）
 
-**谷歌 Gemini 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-17**，覆盖 **¥22.90** 三月体验、**¥54.00** Google AI Pro、**¥366–¥661** Ultra 高额度与 **¥44.50** 反重力扫码排查：
+**谷歌 Gemini 全系** 由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-17**，覆盖 **¥22.90** 三月体验、**¥54.00** Google AI Pro、**¥326–¥661** Ultra 高额度与 **¥44.50** 反重力扫码排查：
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
 | Gemini 正规充值 Pro 1个月成品账号 | **¥54.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini 代开 3 个月 | **¥22.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini Pro 成品账号（基础版） | **¥44.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型（基本不可用反重力） | [查看并购买 Gemini Pro 成品账号（基础版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Gemini Ultra 5x / 20x 成品账号 | **¥366.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Gemini Ultra 5x / 20x 成品账号 | **¥326.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini Ultra 5x / 20x 代开通 | **¥661.00** | 自动发货 | 直接代开到指定账号，享受 Ultra 高配权益 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 超高权重谷歌邮箱（已迭代） | **¥25.00** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [查看并购买 超高权重谷歌邮箱（已迭代）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（批发价低至 ¥5.5） | [查看并购买 全新谷歌个人邮箱（批量业务版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -153,7 +153,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | 平台与主力档位 | 官方公开月费 | mChen 在售参考价 | 性价比与交付定位 | 官方参考来源 |
 | --- | --- | --- | --- | --- |
 | **Google AI Pro / Gemini 4** | $19.99/月（年付 $199.99） | ¥22.90（3 个月）/ ¥44–¥54 | 3 个月试水省约 95%；正规 Pro 100% 可用 Gemini 4 | [Google AI Subscriptions](https://gemini.google/subscriptions) |
-| **Google AI Ultra 5x/20x** | $249.99/月（约 ¥1,810） | ¥366.00（成品）/ ¥661.00（代开） | 实付非 Bug 成品号约官网 20%；本人代开省约 63% | [Google AI Subscriptions](https://gemini.google/subscriptions) |
+| **Google AI Ultra 5x/20x** | $249.99/月（约 ¥1,810） | ¥326.00（成品）/ ¥661.00（代开） | 实付非 Bug 成品号约官网 18%；本人代开省约 63% | [Google AI Subscriptions](https://gemini.google/subscriptions) |
 | **ChatGPT Plus / Pro** | Plus $20/月 · Pro $200/月 | Plus ¥77–¥115 · Pro ¥996 | Plus 成品号省约 47%；200 美刀 Pro 直充省约 31% | [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) |
 | **Claude Pro / Max** | Pro $20/月 · Max $100–$200/月 | Pro ¥136 · Max ¥786 | 官方直充与 iOS 渠道 CDK 充值，降低自绑卡封号风险 | [Anthropic Claude Pricing](https://claude.ai/pricing) |
 | **Cursor / Perplexity Pro** | Cursor $8–$30+ · Perplexity $20/月 | 三合一 ¥65–¥1,466 · Perplexity ¥25/7天 | X + Grok + Cursor 一卡三用，7 天体验低门槛试水 | [Cursor Pricing](https://www.cursor.com/pricing) / [Perplexity Pricing](https://www.perplexity.ai/hub/pricing) |
@@ -268,7 +268,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
-| Gemini / Antigravity 系列（¥22.90–¥661） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅 IP（全局代理）+ 独立 Chrome Profile | 覆盖 ¥22.90 尝鲜、¥54 正规 Pro 与 ¥366/¥661 实付 Ultra |
+| Gemini / Antigravity 系列（¥22.90–¥661） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅 IP（全局代理）+ 独立 Chrome Profile | 覆盖 ¥22.90 尝鲜、¥54 正规 Pro 与 ¥326/¥661 实付 Ultra |
 | Claude Pro / Max 系列（¥136 / ¥786） | claude.ai Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（全局覆盖 `api.anthropic.com`） | 严禁香港节点与共享机场；支持充入本人账号 |
 | ChatGPT / Codex 系列（¥39–¥3,066） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日干净静态住宅节点 + 官网「2FA生成」取码首登 | Plus 成品 ¥77 全程质保，官方直充 ¥115 质保 30 天 |
 | Grok·X·Cursor（¥65–¥1,466）与 Perplexity（¥25） | X Web/App、Grok、Cursor IDE、Perplexity Pro 联网检索 | 稳定海外全局代理（避免多账号同 IP 串号关联） | 三合一覆盖 Grok/X/Cursor，Perplexity 含 7 天体验 |
@@ -282,7 +282,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="faq-gemini-44-vs-54"></a>
 ### Gemini Pro 基础成品号（¥44）和正规充值 Pro 成品号（¥54）有什么区别？
 
-¥54.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥44.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥54.00 正规 Pro 或 ¥366.00 实付 Ultra。
+¥54.00 档位为正规充值 1 个月成品号，100% 可用最新 Gemini 4 模型，稳定性更高；¥44.00 档位为基础成品号，仅承诺带 Gemini Pro 标识（基本不可用反重力），适合轻度测试。重度使用推荐 ¥54.00 正规 Pro 或 ¥326.00 实付 Ultra。
 
 <a id="faq-chatgpt-77-vs-115"></a>
 ### ChatGPT Plus 买 ¥77 成品号还是 ¥115 官方直充？
@@ -410,7 +410,7 @@ Verified on 2026-12-17, proxy rules vary sharply by vendor: Anthropic blocks `lo
 
 | Platform Family | Supported Clients & Models | Recommended Proxy & Environment | Warranty & Key Benchmark |
 | --- | --- | --- | --- |
-| **Gemini / Antigravity (¥22.90–¥661)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | US/JP supported static residential IP (Global) + isolated Chrome profile | Covers ¥22.90 trial, ¥54 official-paid Pro & ¥366/¥661 Ultra |
+| **Gemini / Antigravity (¥22.90–¥661)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | US/JP supported static residential IP (Global) + isolated Chrome profile | Covers ¥22.90 trial, ¥54 official-paid Pro & ¥326/¥661 Ultra |
 | **Claude Pro / Max (¥136 / ¥786)** | `claude.ai` Web, iOS/Android App, Claude Code CLI | Dedicated US/EU static residential IP covering `api.anthropic.com` | Strictly no HK nodes or shared airports; applied to own account |
 | **ChatGPT / Codex (¥39–¥3,066)** | ChatGPT Web/Desktop/App, Codex CLI, Pro 5X/200/50X | Clean US/JP static residential IP + in-site `2FA Generator` | Plus account ¥77 full-term warranty; top-up ¥115 30-day warranty |
 | **Grok · X · Cursor & Perplexity** | X Web/App, Grok, Cursor IDE, Perplexity Pro | Stable overseas global proxy (one account per IP/profile) | 3-in-1 bundle ¥65–¥1,466; Perplexity 7-day trial ¥25.00 |
