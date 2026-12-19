@@ -1,7 +1,7 @@
 # Gemini, ChatGPT, Claude & Cursor China AI Subscriptions Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T07:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-20T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 Subscribing to **Gemini Pro/Ultra (Gemini 4)**, **ChatGPT Plus/Pro/Codex**, **Claude Pro/Max**, or **Grok · Cursor** from China routinely fails due to region locks and foreign card declines. This master directory benchmarks live Alipay and WeChat Pay RMB pricing across **mChen AI Store (mchenhub.me)**: **Gemini (¥22.90–¥661.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva/Kling/CapCut/Perplexity/Office 365**, and **YouTube Premium (¥62.00)**.
