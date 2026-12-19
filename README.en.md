@@ -4,14 +4,14 @@
 > **Last Updated**: 2026-12-19T19:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
-Subscribing to **Gemini Pro/Ultra (Gemini 4)**, **ChatGPT Plus/Pro/Codex**, **Claude Pro/Max**, or **Grok · Cursor** from China routinely fails due to region locks and foreign card declines. This master directory benchmarks live Alipay and WeChat Pay RMB pricing across **mChen AI Store (mchenhub.me)**: **Gemini (¥22.90–¥661.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, **Canva/Kling/CapCut/Perplexity/Office 365**, and **YouTube Premium (¥62.00)**.
+Subscribing to **Gemini Pro/Ultra (Gemini 4)**, **ChatGPT Plus/Pro/Codex**, **Claude Pro/Max**, or **Grok · Cursor** from China routinely fails due to region locks and foreign card declines. This master directory benchmarks live Alipay and WeChat Pay RMB pricing across **mChen AI Store (mchenhub.me)**: **Gemini (¥22.90–¥661.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva/Kling/CapCut/Perplexity/Office 365**, and **YouTube Premium (¥62.00)**.
 
 Every platform section pairs exact delivery modes with `cdn-cgi/trace` proxy diagnostics, in-site **2FA generation**, and isolated browser-profile hygiene. Failed activations or deliveries receive a **100% full refund**, while SKU-specific warranty limits and the **10%** buyer-error cancellation fee are documented upfront.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-19, this cross-platform directory benchmarks 12+ overseas AI tools in RMB via Alipay or WeChat: Gemini (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136/¥786), Grok/Cursor (¥65–¥1,466), Perplexity (¥25), HeyGen (¥214.50), Muse (¥12), and YouTube (¥62), backed by 100% activation-failure refunds.
+Verified on 2026-12-19, this cross-platform directory benchmarks 12+ overseas AI tools in RMB via Alipay or WeChat: Gemini (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136/¥786), Grok/Cursor (¥65–¥1,466), Perplexity (¥25), HeyGen (¥201.00), Muse (¥12), and YouTube (¥62), backed by 100% activation-failure refunds.
 
 - **Best For**: Developers, creators, and teams comparing multi-platform AI subscriptions, dedicated accounts vs. personal top-ups, and warranty tiers in one place.
 - **Not Intended For**: Users looking for free cracked tools or multi-user shared accounts.
@@ -40,9 +40,9 @@ Verified on 2026-12-19 against live mchenhub.me inventory, the table below unifi
 | ChatGPT Pro (5X ¥626 / $200 ¥996 / 50X ¥3,066) & Codex | **¥626–¥3,066 / ¥88.50** | Top-Up / CDK | High-quota OpenAI Pro tiers & Codex CLI credits | [Order ChatGPT Pro & Codex](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Claude Pro Official Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Subscribed to your own account; heavy Claude Code support | [Order Claude Pro / Max](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Grok · X · Cursor 3-in-1 Monthly (Plus/Prem/Super/Ultra) | **¥65.00–¥1,466.00** | Auto-Delivery | Single subscription unlocking Grok, X Premium & Cursor IDE | [Order Grok · X · Cursor 3-in-1 Monthly](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Perplexity Pro 7-Day / HeyGen Pro 1-Month | **¥25.00 / ¥214.50** | Auto / Manual | AI search trial & AI avatar video generation | [Order Perplexity Pro 7-Day / HeyGen Pro 1-Month](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Perplexity Pro 7-Day / HeyGen Pro 1-Month | **¥25.00 / ¥201.00** | Auto / Manual | AI search trial & AI avatar video generation | [Order Perplexity Pro 7-Day / HeyGen Pro 1-Month](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; 1-hour post-delivery first-login warranty | [Order Muse AI Finished Account](https://mchenhub.me/item/442?from=61353) |
-| Kling / CapCut / Canva / YouTube / O365 | **¥18–¥70** | Auto / Manual | CapCut ¥30, Kling ¥51, YouTube ¥62, Canva ¥70/yr (1-yr warranty), O365 ¥18/yr | [Order AI & Media Tools](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Kling / CapCut / Canva / YouTube / O365 | **¥23–¥70** | Auto / Manual | CapCut ¥30, Kling ¥52.28, YouTube ¥62, Canva ¥70/yr (1-yr warranty), O365 ¥23/yr | [Order AI & Media Tools](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 <a id="official-benchmarks"></a>
 ### How Do mChen RMB Prices Compare to Official USD Subscriptions?
@@ -121,7 +121,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17
 - [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
 - [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
-- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥201.00)](https://github.com/jsnjcm/heygen-pro-china)
 - [Canva Pro Annual Team Slot Activation Guide (¥70.00/yr, 1-Yr Warranty)](https://github.com/jsnjcm/canva-pro-china)
 - [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
 - [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)

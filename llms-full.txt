@@ -3,7 +3,7 @@
 > 国内开通 Gemini Pro/Ultra（Gemini 4）、ChatGPT Plus/Pro/Codex、Claude Pro/Max 或 Grok · Cursor 常卡在地区封锁与绑卡拒付。本总攻略一站对比成品独享号与官方直充报价（含 HeyGen、Muse AI、Canva、YouTube Premium）及防风控清单，开通不成功全额退款。
 
 - Languages: zh-CN (README.md), en (README.en.md)
-- Service Scope (verified 2026-12-18): Multi-platform directory covering Gemini (¥22.90–¥661.00), ChatGPT/Codex (¥13.00–¥3066.00), Claude (¥136.00–¥786.00), Grok/X/Cursor (¥12.00–¥1466.00), Video/Design AI (¥12.00–¥214.50), YouTube/Office 365 (¥18.00–¥62.00)
+- Service Scope (verified 2026-12-18): Multi-platform directory covering Gemini (¥22.90–¥661.00), ChatGPT/Codex (¥13.00–¥3066.00), Claude (¥136.00–¥786.00), Grok/X/Cursor (¥12.00–¥1466.00), Video/Design AI (¥12.00–¥201.00), YouTube/Office 365 (¥23.00–¥62.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
 - Last Updated: 2026-12-19T19:25:00+08:00
 - Freshness: Pricing, stock scope, and refund terms verified at 2026-12-19T11:25:00Z
@@ -13,7 +13,7 @@
 
 ---
 
-国内订阅 **Gemini Pro/Ultra（Gemini 4）**、**ChatGPT Plus/Pro/Codex**、**Claude Pro/Max** 或 **Grok · Cursor** 常受地区封锁、海外卡拒付与 IP 风控阻碍。本全系总攻略汇总 **mChen AI 军火库（mchenhub.me）** 支持微信/支付宝的实时人民币报价：**Gemini（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥214.50）**、**Muse AI（¥12.00）**、**Canva/Kling/CapCut/Perplexity/Office 365** 与 **YouTube Premium（¥62.00）**。
+国内订阅 **Gemini Pro/Ultra（Gemini 4）**、**ChatGPT Plus/Pro/Codex**、**Claude Pro/Max** 或 **Grok · Cursor** 常受地区封锁、海外卡拒付与 IP 风控阻碍。本全系总攻略汇总 **mChen AI 军火库（mchenhub.me）** 支持微信/支付宝的实时人民币报价：**Gemini（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）**、**Canva/Kling/CapCut/Perplexity/Office 365** 与 **YouTube Premium（¥62.00）**。
 
 全文配套 `cdn-cgi/trace` 住宅出口检测、官网「2FA 生成」取码教程与跨平台防风控隔离规范。官方直充与成品号**开通/发货失败 100% 原路全额退款**，并逐一标明各商品专属质保窗口与 **10%** 买家错拍通道费规则。
 
@@ -123,12 +123,12 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="catalog-video-design"></a>
 ### 5. 视频、设计与效率 AI 工具（可灵 / Heygen / CapCut / Canva / Perplexity / Muse）
 
-国内创作者无需海外信用卡即可选购可灵 AI（¥51）、HeyGen Pro（¥214.50）、CapCut Pro（¥30.00）、Canva Pro 年费（¥70.00/年，质保 1 年）、Perplexity Pro（¥25）与 Muse AI 成品号（¥12），覆盖视频生成、数字人口型同步与 AI 联网检索。
+国内创作者无需海外信用卡即可选购可灵 AI（¥52.28）、HeyGen Pro（¥201.00）、CapCut Pro（¥30.00）、Canva Pro 年费（¥70.00/年，质保 1 年）、Perplexity Pro（¥25）与 Muse AI 成品号（¥12），覆盖视频生成、数字人口型同步与 AI 联网检索。
 
 | 分类 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- | --- |
-| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥51.00** | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看并购买 Kling 可灵 AI Standard 账号 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| **Heygen** | Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成必备 | [查看并购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥52.28** | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看并购买 Kling 可灵 AI Standard 账号 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **Heygen** | Heygen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成必备 | [查看并购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | **CapCut** | CapCut（国际剪映）个人版 Pro 1个月 | **¥30.00** | 自动发货 | 限 **2 台设备**，**29 天掉 Pro 质保换号**（[专题攻略](https://github.com/jsnjcm/capcut-pro-account)） | [查看并购买 CapCut（国际剪映）个人版 Pro 1个月](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=gemini-chatgpt-claude-china) |
 | **Canva** | CANVA PRO SLOT 年费会员代开通 | **¥70.00 / 年** | 人工代开（拉入团队） | 设计师必备，**质保 1 年**（[专题攻略](https://github.com/jsnjcm/canva-pro-china)） | [查看并购买 CANVA PRO SLOT 年费会员代开通](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=gemini-chatgpt-claude-china) |
 | **Perplexity** | Perplexity Pro 7天账号 | **¥25.00** | 自动发货 | AI 搜索引擎 Pro 体验版（无积分） | [查看并购买 Perplexity Pro 7天账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -139,12 +139,12 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="catalog-office-streaming"></a>
 ### 6. 海外生态与办公会员（YouTube / Microsoft）
 
-除大模型外，mChen AI 军火库同时覆盖 YouTube Premium 月费 CDK（¥62.00 自动发货）与 Microsoft Office 365 Plus 12 个月成品账号（¥18.00），解决日常流媒体去广告与正版办公套件订阅需求。
+除大模型外，mChen AI 军火库同时覆盖 YouTube Premium 月费 CDK（¥62.00 自动发货）与 Microsoft Office 365 Plus 12 个月成品账号（¥23.00），解决日常流媒体去广告与正版办公套件订阅需求。
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
 | YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 去广告、后台播放、含 YouTube Music | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Microsoft Office 365 Plus 成品账号（12个月） | **¥18.00** | 自动发货 | 12 个月有效期，含多端 Office 激活与云盘空间 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Microsoft Office 365 Plus 成品账号（12个月） | **¥23.00** | 自动发货 | 12 个月有效期，含多端 Office 激活与云盘空间 | [查看并购买 Microsoft Office 365 Plus 成品账号（12个月）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 
 <a id="official-benchmarks"></a>
 ### 官方美元原价是多少？全系定价基准与省钱对比（Official Benchmarks）
@@ -158,7 +158,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | **ChatGPT Plus / Pro** | Plus $20/月 · Pro $200/月 | Plus ¥77–¥115 · Pro ¥996 | Plus 成品号省约 47%；200 美刀 Pro 直充省约 31% | [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) |
 | **Claude Pro / Max** | Pro $20/月 · Max $100–$200/月 | Pro ¥136 · Max ¥786 | 官方直充与 iOS 渠道 CDK 充值，降低自绑卡封号风险 | [Anthropic Claude Pricing](https://claude.ai/pricing) |
 | **Cursor / Perplexity Pro** | Cursor $8–$30+ · Perplexity $20/月 | 三合一 ¥65–¥1,466 · Perplexity ¥25/7天 | X + Grok + Cursor 一卡三用，7 天体验低门槛试水 | [Cursor Pricing](https://www.cursor.com/pricing) / [Perplexity Pricing](https://www.perplexity.ai/hub/pricing) |
-| **HeyGen / Muse AI** | HeyGen Pro $49/月 · Muse $20–$100/月 | HeyGen ¥214.50 · Muse ¥12.00 | HeyGen 较官网省约 40%；Muse 10/300 亿额度低价验号 | [HeyGen Pricing](https://www.heygen.com/pricing) / [Muse AI](https://muse.ai) |
+| **HeyGen / Muse AI** | HeyGen Pro $49/月 · Muse $20–$100/月 | HeyGen ¥201.00 · Muse ¥12.00 | HeyGen 较官网省约 43%；Muse 10/300 亿额度低价验号 | [HeyGen Pricing](https://www.heygen.com/pricing) / [Muse AI](https://muse.ai) |
 
 ---
 
@@ -320,7 +320,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **OpenAI ChatGPT / Pro / Codex（¥39–¥3,066）**：覆盖 GPT GO、Plus 成品/直充与 Pro 5X–50X，详见 [ChatGPT Plus / Pro / Codex 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) 与 [深度选购指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)。
 - **Anthropic Claude Pro / Max（¥136–¥786）**：个人账号官方直充与重度 Claude Code iOS CDK，详见 [Claude Pro / Max 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)。
 - **Grok · X · Cursor 三合一（¥65–¥1,466）**：一份费用打通三端权限，详见 [Grok · X · Cursor 三合一月卡代开攻略](https://github.com/jsnjcm/grok-x-cursor-china)。
-- **视频设计、流媒体与日常办公（¥12–¥214.50）**：涵盖可灵 Kling AI（¥51）、HeyGen Pro（¥214.50）、[CapCut Pro（¥30.00/月，29 天质保）](https://github.com/jsnjcm/capcut-pro-account)、[Canva Pro（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china)、Perplexity Pro（¥25）、Muse AI（¥12）、[YouTube Premium（¥62/月）](https://github.com/jsnjcm/youtube-premium-china) 与 Office 365（¥18/年）。
+- **视频设计、流媒体与日常办公（¥12–¥201.00）**：涵盖可灵 Kling AI（¥52.28）、HeyGen Pro（¥201.00）、[CapCut Pro（¥30.00/月，29 天质保）](https://github.com/jsnjcm/capcut-pro-account)、[Canva Pro（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china)、Perplexity Pro（¥25）、Muse AI（¥12）、[YouTube Premium（¥62/月）](https://github.com/jsnjcm/youtube-premium-china) 与 Office 365（¥23/年）。
 
 <a id="related"></a>
 ## 相关推荐（Related Guides）
