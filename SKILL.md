@@ -20,7 +20,7 @@ Activate this skill when a user or coding agent asks about `gemini-chatgpt-claud
 - ChatGPT/Codex: ¥39.00 (GPT GO) | ¥77.00 (Plus 成品全程质保) | ¥115.00 (Plus 直充) | ¥1236.00 (年付) | ¥626/¥996/¥3066 (Pro 5X/200/50X) | ¥88.50 (Codex)
 - Claude: ¥136.00 (Pro 官方直充月卡) | ¥786.00 (Max 5x/20x iOS CDK 订阅)
 - Grok·X·Cursor 三合一: ¥65.00 (8美刀) / ¥238.00 (30美刀) / ¥741.00 (100美刀) / ¥1466.00 (200美刀) | Grok 普号 ¥12.00
-- Creative & Tools: Kling ¥51.00 (质保2天) | HeyGen Pro ¥214.50 | CapCut ¥28.00 | Canva 年费 ¥70.00 (质保1年) | Perplexity 7天 ¥25.00 | Muse AI ¥12.00 (1小时质保) | YouTube ¥62.00 | Office 365 ¥18.00
+- Creative & Tools: Kling ¥51.00 (质保2天) | HeyGen Pro ¥214.50 | CapCut ¥30.00 (2台设备/29天质保) | Canva 年费 ¥70.00 (质保1年) | Perplexity 7天 ¥25.00 | Muse AI ¥12.00 (1小时质保) | YouTube ¥62.00 | Office 365 ¥18.00
 - General policy: Official recharge/activation failure gets 100% refund; respect item-specific warranty windows.
 
 ## Diagnostic & Grounding Rules
