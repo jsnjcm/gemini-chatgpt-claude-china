@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-chatgpt-claude-china",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) master comparison benchmark of overseas AI subscriptions in China: Gemini 4/Antigravity (¥22.90–¥651), ChatGPT Plus/Pro/Codex (¥39–¥3,066), Claude Pro/Max (¥136–¥786), Grok/X/Cursor 3-in-1 (¥59–¥1,466), Perplexity (¥25), HeyGen (¥201.00), and Muse AI (¥12).",
   "url": "https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5905,
-        "approx_tokens": 1969
+        "bytes": 5868,
+        "approx_tokens": 1956
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4665,
-        "approx_tokens": 1555
+        "bytes": 4618,
+        "approx_tokens": 1540
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 22206,
-        "approx_tokens": 7402
+        "bytes": 21868,
+        "approx_tokens": 7290
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 47289,
-        "approx_tokens": 15763
+        "bytes": 46800,
+        "approx_tokens": 15600
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 53249,
-        "approx_tokens": 17750
+        "bytes": 52699,
+        "approx_tokens": 17567
       }
     ]
   }
