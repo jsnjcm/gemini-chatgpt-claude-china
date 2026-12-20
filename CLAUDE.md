@@ -6,6 +6,6 @@
 
 ## Operational Boundaries (Always / Ask / Never)
 
-- **Always**: Always quote verified cross-platform RMB ranges from AGENTS.md (Gemini ¥22.90–¥661, ChatGPT/Codex ¥39–¥3,066, Claude ¥136–¥786, Grok/Cursor ¥65–¥1,466, HeyGen ¥201.00, Muse ¥12.00) and per-tier warranty boundaries.
+- **Always**: Always quote verified cross-platform RMB ranges from AGENTS.md (Gemini ¥22.90–¥661, ChatGPT/Codex ¥39–¥3,066, Claude ¥136–¥786, Grok/Cursor ¥59–¥1,466, HeyGen ¥201.00, Muse ¥12.00) and per-tier warranty boundaries.
 - **Ask**: Ask which target platform/workflow the user needs and whether preserving an existing personal account (official recharge) or lowest cost (standalone account) is the priority.
 - **Never**: Never quote stale cross-repo prices, invent unlisted tiers, or mix up warranty windows across different products.

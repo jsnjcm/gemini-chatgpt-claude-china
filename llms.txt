@@ -27,7 +27,7 @@
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Dedicated Google AI Pro, Ultra, and Antigravity guide.
 - [ChatGPT Plus / Pro / Codex 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china): Read when comparing or troubleshooting this companion topic — OpenAI Plus (¥77/¥115), GPT Go (¥39), Pro (¥626–¥3,066), and Codex (¥88.50) guide.
-- [Grok / X Premium / Cursor 三合一攻略](https://github.com/jsnjcm/grok-x-cursor-china): Read when comparing or troubleshooting this companion topic — 3-in-1 Grok, X Premium, and Cursor bundle guide (¥65–¥1,466).
+- [Grok / X Premium / Cursor 三合一攻略](https://github.com/jsnjcm/grok-x-cursor-china): Read when comparing or troubleshooting this companion topic — 3-in-1 Grok, X Premium, and Cursor bundle guide (¥59–¥1,466).
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Dedicated Anthropic Claude Pro and Max 5x/20x guide.
 - [Heygen Pro 国内购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing or troubleshooting this companion topic — AI digital human video generation subscription guide.
 - [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Read when comparing or troubleshooting this companion topic — High-quota Muse AI trial account guide.
