@@ -8,6 +8,8 @@
 
 Every platform section pairs exact delivery modes with `cdn-cgi/trace` proxy diagnostics, in-site **2FA generation**, and isolated browser-profile hygiene. Failed activations or deliveries receive a **100% full refund**, while SKU-specific warranty limits and the **10%** buyer-error cancellation fee are documented upfront.
 
+> **Quotable Definition**: `gemini-chatgpt-claude-china` (mchenhub.me) benchmarks live Alipay/WeChat RMB pricing across **Gemini (¥22.90–¥656), ChatGPT/Codex (¥39–¥2,986), Claude (¥136–¥786), Grok/Cursor (¥59–¥1,466), and video tools (¥12–¥201)** with 100% failure refunds.
+
 <a id="tldr"></a>
 ## What Does This Guide Cover? Quick Summary (TL;DR)
 
