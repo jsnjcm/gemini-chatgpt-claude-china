@@ -1,7 +1,7 @@
 # Gemini, ChatGPT, Claude & Cursor China AI Subscriptions Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
 **`gemini-chatgpt-claude-china`** is the master cross-platform directory by **mChen AI Store (mchenhub.me)** benchmarking Alipay and WeChat Pay RMB pricing across **Gemini (¥22.90–¥651.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
@@ -105,7 +105,7 @@ Under mchenhub.me invariants verified 2026-12-17, platform or channel activation
 
 Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) & [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md)):
 
-> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Guide](https://github.com/jsnjcm/muse-ai-account)
+> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥651)](https://github.com/jsnjcm/gemini-pro-china)
