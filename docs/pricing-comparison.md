@@ -93,7 +93,7 @@
 
 | 分类 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- | --- |
-| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥52.28** | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看并购买 Kling 可灵 AI Standard 账号 1个月](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| **可灵 AI** | Kling 可灵 AI Standard 账号 1个月 | **¥52.28** | 自动发货 | 含 660–1000 积分，质保 2 天（[可灵 Kling AI 购买指南](https://github.com/jsnjcm/kling-ai-account)） | [查看并购买 Kling 可灵 AI Standard 账号 1个月](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=gemini-chatgpt-claude-china) |
 | **Heygen** | Heygen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成必备 | [查看并购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | **CapCut** | CapCut（国际剪映）个人版 Pro 1个月 | **¥30.00** | 自动发货 | 限 **2 台设备**，**29 天掉 Pro 质保换号**（[CapCut Pro 购买攻略](https://github.com/jsnjcm/capcut-pro-account)） | [查看并购买 CapCut（国际剪映）个人版 Pro 1个月](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=gemini-chatgpt-claude-china) |
 | **Canva** | CANVA PRO SLOT 年费会员代开通 | **¥70.00 / 年** | 人工代开（拉入团队） | 设计师必备，**质保 1 年**（[Canva Pro 年费代开攻略](https://github.com/jsnjcm/canva-pro-china)） | [查看并购买 CANVA PRO SLOT 年费会员代开通](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=gemini-chatgpt-claude-china) |

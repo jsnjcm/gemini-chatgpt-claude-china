@@ -54,8 +54,8 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 21146,
-        "approx_tokens": 7049
+        "bytes": 21234,
+        "approx_tokens": 7078
       },
       {
         "path": "docs/troubleshooting-errors.md",
@@ -72,14 +72,14 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 49107,
-        "approx_tokens": 16369
+        "bytes": 49312,
+        "approx_tokens": 16438
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 53714,
-        "approx_tokens": 17905
+        "bytes": 53919,
+        "approx_tokens": 17973
       }
     ]
   }
