@@ -4,14 +4,14 @@
 > **Last Updated**: 2026-12-21T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-chatgpt-claude-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
 
-**`gemini-chatgpt-claude-china`** is the master cross-platform directory by **mChen AI Store (mchenhub.me)** benchmarking Alipay and WeChat Pay RMB pricing across **Gemini (¥22.90–¥651.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
+**`gemini-chatgpt-claude-china`** is the master cross-platform directory by **mChen AI Store (mchenhub.me)** benchmarking Alipay and WeChat Pay RMB pricing across **Gemini (¥22.90–¥656.00)**, **ChatGPT/Codex (¥39.00–¥2,986.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
 
 Every platform section pairs exact delivery modes with `cdn-cgi/trace` proxy diagnostics, in-site **2FA generation**, and isolated browser-profile hygiene. Failed activations or deliveries receive a **100% full refund**, while SKU-specific warranty limits and the **10%** buyer-error cancellation fee are documented upfront.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-20, this cross-platform directory benchmarks 12+ overseas AI tools in RMB via Alipay or WeChat: Gemini (¥22.90–¥651), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136/¥786), Grok/Cursor (¥59–¥1,466), Perplexity (¥25), HeyGen (¥201.00), Muse (¥12), and YouTube (¥62), backed by 100% activation-failure refunds via Alipay or WeChat Pay on mchenhub.me, backed by 100% platform-failure refunds and clean residential IP setup.
+Verified on 2026-12-20, this cross-platform directory benchmarks 12+ overseas AI tools in RMB via Alipay or WeChat: Gemini (¥22.90–¥656), ChatGPT/Codex (¥39–¥2,986), Claude Pro/Max (¥136/¥786), Grok/Cursor (¥59–¥1,466), Perplexity (¥25), HeyGen (¥201.00), Muse (¥12), and YouTube (¥62), backed by 100% activation-failure refunds via Alipay or WeChat Pay on mchenhub.me, backed by 100% platform-failure refunds and clean residential IP setup.
 
 - **Best For**: Developers, creators, and teams comparing multi-platform AI subscriptions, dedicated accounts vs. personal top-ups, and warranty tiers in one place.
 - **Refund & Warranty**: 100% full refund on activation failure; 10% fee on buyer-error unused key returns (see [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md)).
@@ -34,15 +34,15 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Do Gemini, ChatGPT, Claude & Cursor Cost in China?
 
-Verified on 2026-12-19 against live mchenhub.me inventory, the table below unifies entry trials, dedicated accounts, and official top-ups from ¥12.00 Muse AI (7,700+ sold) and ¥22.90 Gemini (14,000+ sold) up to ¥3,066.00 ChatGPT Pro 50X—all backed by 100% activation-failure refunds.
+Verified on 2026-12-19 against live mchenhub.me inventory, the table below unifies entry trials, dedicated accounts, and official top-ups from ¥12.00 Muse AI (7,700+ sold) and ¥22.90 Gemini (14,000+ sold) up to ¥2,986.00 ChatGPT Pro 50X—all backed by 100% activation-failure refunds.
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | Gemini 3-Month Trial (Gemini 4 / Antigravity) | **¥22.90** | Auto-Delivery | Activation-only trial; 100% refund on activation failure | [Order Gemini 3-Month Trial](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | 100% Gemini 4 compatible; stable daily Pro tier | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| Gemini Ultra 5x/20x (Account / Personal Top-Up) | **¥326.00 / ¥651.00** | Auto-Delivery | Legit paid non-bug Ultra tiers; personal top-up available | [Order Gemini Ultra 5x/20x](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| Gemini Ultra 5x/20x (Account / Personal Top-Up) | **¥326.00 / ¥656.00** | Auto-Delivery | Legit paid non-bug Ultra tiers; personal top-up available | [Order Gemini Ultra 5x/20x](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | ChatGPT Plus (Dedicated Account / Official Top-Up) | **¥77.00 / ¥115.00** | Auto-Delivery | Dedicated ¥77 full-term warranty; top-up ¥115 30-day warranty | [Order ChatGPT Plus](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
-| ChatGPT Pro (5X ¥626 / $200 ¥996 / 50X ¥3,066) & Codex | **¥626–¥3,066 / ¥88.50** | Top-Up / CDK | High-quota OpenAI Pro tiers & Codex CLI credits | [Order ChatGPT Pro & Codex](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
+| ChatGPT Pro (5X ¥626 / $200 ¥996 / 50X ¥2,986) & Codex | **¥626–¥2,986 / ¥88.50** | Top-Up / CDK | High-quota OpenAI Pro tiers & Codex CLI credits | [Order ChatGPT Pro & Codex](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Claude Pro Official Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Subscribed to your own account; heavy Claude Code support | [Order Claude Pro / Max](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Grok · X · Cursor 3-in-1 Monthly (Plus/Prem/Super/Ultra) | **¥59.00–¥1,466.00** | Auto-Delivery | Single subscription unlocking Grok, X Premium & Cursor IDE | [Order Grok · X · Cursor 3-in-1 Monthly](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
 | Perplexity Pro 7-Day / HeyGen Pro 1-Month | **¥25.00 / ¥201.00** | Auto / Manual | AI search trial & AI avatar video generation | [Order Perplexity Pro 7-Day / HeyGen Pro 1-Month](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china) |
@@ -60,7 +60,7 @@ Benchmarked on 2026-12-19 against official USD pricing from [OpenAI](https://ope
 <a id="comparison"></a>
 ## Should You Buy a Dedicated Account, Official Top-Up, or Starter Account?
 
-Verified on 2026-12-19 per [OpenAI Pricing](https://openai.com/chatgpt/pricing), [Anthropic Pricing](https://platform.claude.com/docs/en/pricing), and [Google AI Plans](https://gemini.google/subscriptions), Dedicated Accounts (¥77.00 GPT Plus, ¥54.00 Gemini Pro, ¥12.00 Muse AI) deliver instant card-free access, whereas Official Top-Ups/CDKs (¥115.00 GPT Plus, ¥136.00 Claude Pro, ¥786.00 Claude Max, ¥651.00 Gemini Ultra) preserve your personal chat history and projects.
+Verified on 2026-12-19 per [OpenAI Pricing](https://openai.com/chatgpt/pricing), [Anthropic Pricing](https://platform.claude.com/docs/en/pricing), and [Google AI Plans](https://gemini.google/subscriptions), Dedicated Accounts (¥77.00 GPT Plus, ¥54.00 Gemini Pro, ¥12.00 Muse AI) deliver instant card-free access, whereas Official Top-Ups/CDKs (¥115.00 GPT Plus, ¥136.00 Claude Pro, ¥786.00 Claude Max, ¥656.00 Gemini Ultra) preserve your personal chat history and projects.
 
 - **Personal Official Top-Up**: Recharges your existing account to preserve history and projects (100% failure refund).
 - **Dedicated Ready Account**: Lowest RMB entry cost with auto-delivery and in-site 2FA Generator.
@@ -95,7 +95,7 @@ Verified on 2026-12-20, these two policy answers resolve the core cross-platform
 <a id="faq-topup-vs-account"></a>
 ### Personal top-up vs. dedicated account: which is safer?
 
-Verified on 2026-12-20, choose Official Top-Up (ChatGPT ¥115.00 with 16,000+ sold, Claude ¥136.00, Gemini Ultra ¥651.00) when preserving existing workspace data is essential. Pick Dedicated Accounts (ChatGPT ¥77.00, Gemini Pro ¥54.00, Muse ¥12.00) to isolate risk from your primary email.
+Verified on 2026-12-20, choose Official Top-Up (ChatGPT ¥115.00 with 16,000+ sold, Claude ¥136.00, Gemini Ultra ¥656.00) when preserving existing workspace data is essential. Pick Dedicated Accounts (ChatGPT ¥77.00, Gemini Pro ¥54.00, Muse ¥12.00) to isolate risk from your primary email.
 
 <a id="faq-refund-policy"></a>
 ### What is the standard refund policy?
@@ -110,8 +110,8 @@ Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](.
 > 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
-- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥651)](https://github.com/jsnjcm/gemini-pro-china)
-- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥651)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥656)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥656)](https://github.com/jsnjcm/gemini-pro-ultra-china)
 - [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
 
 <a id="repo-map"></a>

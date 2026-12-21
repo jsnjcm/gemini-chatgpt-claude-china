@@ -25,7 +25,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="zh-faq"></a>
 ## 常见问题与报错排查（FAQ）
 
-截至 2026-12-19 核验，国内使用 Gemini（¥22.90–¥651）、ChatGPT/Codex（¥39–¥3,066）、Claude（¥136–¥786）与 Cursor/Grok 三合一（¥59–¥1,466）时，地域封锁与支付拒付多由卡段及共享 IP 引发。保持美/日静态全局代理、善用官网 2FA 工具并按各档质保边界下单，官方直充失败 100% 全额退款。
+截至 2026-12-19 核验，国内使用 Gemini（¥22.90–¥656）、ChatGPT/Codex（¥39–¥2,986）、Claude（¥136–¥786）与 Cursor/Grok 三合一（¥59–¥1,466）时，地域封锁与支付拒付多由卡段及共享 IP 引发。保持美/日静态全局代理、善用官网 2FA 工具并按各档质保边界下单，官方直充失败 100% 全额退款。
 
 - **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `吉米粒`、`克劳德`、`油管会员`、`小蓝鸟蓝V`、`国际版剪映`、`可画国际版` 与 `2FA 动态取码` 等全系中文别名；跨平台高频拦截涉及 `"Your country is not supported"`、`"This offer is not available in your country"`、`"Your card has been declined"`、`"Claude is not available in your country"` 与 `"Something went wrong"`。
 
@@ -89,9 +89,9 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
-| Gemini / Antigravity 系列（¥22.90–¥651） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅 IP（全局代理）+ 独立 Chrome Profile | 覆盖 ¥22.90 尝鲜、¥54 正规 Pro 与 ¥326/¥651 实付 Ultra |
+| Gemini / Antigravity 系列（¥22.90–¥656） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅 IP（全局代理）+ 独立 Chrome Profile | 覆盖 ¥22.90 尝鲜、¥54 正规 Pro 与 ¥326/¥656 实付 Ultra |
 | Claude Pro / Max 系列（¥136 / ¥786） | claude.ai Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（全局覆盖 `api.anthropic.com`） | 严禁香港节点与共享机场；支持充入本人账号 |
-| ChatGPT / Codex 系列（¥39–¥3,066） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日干净静态住宅节点 + 官网「2FA生成」取码首登 | Plus 成品 ¥77 全程质保，官方直充 ¥115 质保 30 天 |
+| ChatGPT / Codex 系列（¥39–¥2,986） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日干净静态住宅节点 + 官网「2FA生成」取码首登 | Plus 成品 ¥77 全程质保，官方直充 ¥115 质保 30 天 |
 | Grok·X·Cursor（¥59–¥1,466）与 Perplexity（¥25） | X Web/App、Grok、Cursor IDE、Perplexity Pro 联网检索 | 稳定海外全局代理（避免多账号同 IP 串号关联） | 三合一覆盖 Grok/X/Cursor，Perplexity 含 7 天体验 |
 | 创作与效率工具（HeyGen / Muse / Kling / CapCut / Canva / YouTube / Office 365） | 各平台 Web 工作台及对应 iOS / Android / 桌面端 | 海外静态节点（Canva/YouTube 需匹配兑换地区与付款资料地区） | 按商品质保窗口验号（如 Muse 1 小时首登、Kling 2 天、Canva 1 年） |
 
@@ -115,7 +115,7 @@ Verified on 2026-12-20, these two policy answers resolve the core cross-platform
 <a id="en-faq-topup-vs-account"></a>
 ### Personal top-up vs. dedicated account: which is safer?
 
-Verified on 2026-12-20, choose Official Top-Up (ChatGPT ¥115.00 with 16,000+ sold, Claude ¥136.00, Gemini Ultra ¥651.00) when preserving existing workspace data is essential. Pick Dedicated Accounts (ChatGPT ¥77.00, Gemini Pro ¥54.00, Muse ¥12.00) to isolate risk from your primary email.
+Verified on 2026-12-20, choose Official Top-Up (ChatGPT ¥115.00 with 16,000+ sold, Claude ¥136.00, Gemini Ultra ¥656.00) when preserving existing workspace data is essential. Pick Dedicated Accounts (ChatGPT ¥77.00, Gemini Pro ¥54.00, Muse ¥12.00) to isolate risk from your primary email.
 
 <a id="en-faq-refund-policy"></a>
 ### What is the standard refund policy?
