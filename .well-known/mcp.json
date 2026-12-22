@@ -61,20 +61,20 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 15817,
-        "approx_tokens": 3955
+        "bytes": 16175,
+        "approx_tokens": 4044
       },
       {
         "path": "docs/creative-office-pricing.md",
         "role": "creative-pricing-subdoc",
-        "bytes": 6862,
-        "approx_tokens": 1716
+        "bytes": 7174,
+        "approx_tokens": 1794
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 12612,
-        "approx_tokens": 3153
+        "bytes": 13656,
+        "approx_tokens": 3414
       },
       {
         "path": "README.en.md",
@@ -85,8 +85,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 39714,
-        "approx_tokens": 9929
+        "bytes": 40068,
+        "approx_tokens": 10017
       },
       {
         "path": "llms-full.txt",
