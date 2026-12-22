@@ -1,7 +1,7 @@
 # Gemini, ChatGPT, Claude & Cursor China AI Subscriptions Guide (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-chatgpt-claude-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Master cross-platform directory and pricing table covering Gemini, ChatGPT/Codex, Claude, Grok/X/Cursor, Perplexity, HeyGen, Muse AI, Kling, CapCut, Canva, YouTube Premium, and Office 365. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china).
 

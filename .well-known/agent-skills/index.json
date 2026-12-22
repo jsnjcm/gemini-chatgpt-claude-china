@@ -4,9 +4,11 @@
     {
       "name": "gemini-chatgpt-claude-china",
       "type": "skill-md",
-      "description": "国内开通 Gemini Pro/Ultra（Gemini 4）、ChatGPT Plus/Pro/Codex、Claude Pro/Max 或 Grok · Cursor 常卡在地区封锁与绑卡拒付。本总攻略一站对比成品独享号与官方直充报价（含 HeyGen、Muse AI、Canva、YouTube Premium）及防风控清单，开通不成功全额退款。 Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/gemini-chatgpt-claude-china.",
+      "description": "Master China AI guide: Gemini (¥22.90–¥656), ChatGPT (¥39–¥2,986), Claude (¥136–¥786), Cursor (¥59–¥1,466). Load SKILL.md for SKU & IP rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/SKILL.md",
-      "digest": "sha256:b0bad2de8cf33111ed10b032a4ed38493f714199cb1f95c4e621b5c6d70b3183"
+      "digest": "sha256:b0bad2de8cf33111ed10b032a4ed38493f714199cb1f95c4e621b5c6d70b3183",
+      "uri": "skill://gemini-chatgpt-claude-china/SKILL.md",
+      "summary_approx_tokens": 40
     }
   ]
 }

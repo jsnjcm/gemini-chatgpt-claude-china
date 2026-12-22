@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://gemini-chatgpt-claude-china/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 6110,
-        "approx_tokens": 1528
+        "bytes": 6200,
+        "approx_tokens": 1550
       },
       {
         "path": "AGENTS.md",
@@ -78,15 +85,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 39352,
-        "approx_tokens": 9838
+        "bytes": 39562,
+        "approx_tokens": 9891
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 43449,
-        "approx_tokens": 10863
+        "bytes": 43465,
+        "approx_tokens": 10867
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://gemini-chatgpt-claude-china/SKILL.md",
+      "summary": "Master China AI guide: Gemini (¥22.90–¥656), ChatGPT (¥39–¥2,986), Claude (¥136–¥786), Cursor (¥59–¥1,466). Load SKILL.md for SKU & IP rules.",
+      "summary_approx_tokens": 40
+    }
   }
 }
