@@ -1,7 +1,7 @@
 # Gemini, ChatGPT, Claude & Cursor China AI Subscriptions Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-chatgpt-claude-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Master cross-platform directory and pricing table covering Gemini, ChatGPT/Codex, Claude, Grok/X/Cursor, Perplexity, HeyGen, Muse AI, Kling, CapCut, Canva, YouTube Premium, and Office 365. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 

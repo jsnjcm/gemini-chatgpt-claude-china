@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): Multi-platform directory covering Gemini (¥22.90–¥656.00), ChatGPT/Codex (¥13.00–¥2986.00), Claude (¥136.00–¥786.00), Grok/X/Cursor (¥12.00–¥1466.00), Video/Design AI (¥12.00–¥201.00), YouTube/Office 365 (¥23.00–¥62.00)
 - Policy: Automatic delivery on standard items; full refund if activation or official recharge fails; built-in 2FA generator available on store homepage.
-- Last Updated: 2026-12-22T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T05:30:00Z
+- Last Updated: 2026-12-22T19:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
@@ -16,7 +16,8 @@
 - [2026 国内 AI 会员全系价格表与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
 - [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
-- [Pricing & USD Benchmarks (docs/pricing-comparison.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/docs/pricing-comparison.md): Read when comparing verified RMB SKU prices, official USD savings percentages, and delivery/warranty tiers.
+- [Pricing & USD Benchmarks (docs/pricing-comparison.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/docs/pricing-comparison.md): Read when comparing verified LLM RMB SKU prices, official USD savings percentages, and delivery/warranty tiers.
+- [Creative & Office Pricing (docs/creative-office-pricing.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/docs/creative-office-pricing.md): Read when checking Kling, HeyGen, CapCut, Canva, Perplexity, Muse AI, YouTube & Office 365 RMB pricing.
 - [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
@@ -31,7 +32,6 @@
 - [Grok / X Premium / Cursor 三合一攻略](https://github.com/jsnjcm/grok-x-cursor-china): Read when comparing or troubleshooting this companion topic — 3-in-1 Grok, X Premium, and Cursor bundle guide (¥59–¥1,466).
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Dedicated Anthropic Claude Pro and Max 5x/20x guide.
 - [Heygen Pro 国内购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing or troubleshooting this companion topic — AI digital human video generation subscription guide.
-- [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Read when comparing or troubleshooting this companion topic — High-quota Muse AI trial account guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/gemini-chatgpt-claude-china): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.
 - [Context7 Grounding Manifest (context7.json)](https://raw.githubusercontent.com/jsnjcm/gemini-chatgpt-claude-china/main/context7.json): Use when indexing repository documentation and verified RMB pricing invariants into Context7 MCP.

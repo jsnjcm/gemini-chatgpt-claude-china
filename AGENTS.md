@@ -42,7 +42,8 @@ gemini-chatgpt-claude-china/
 │   └── agent-skills/
 │       └── index.json                 # RFC v0.2.0 SKILL.md SHA-256 discovery index
 ├── docs/
-│   ├── pricing-comparison.md          # Search-intent RMB pricing & USD benchmark sub-doc
+│   ├── pricing-comparison.md          # LLM RMB pricing & USD benchmark sub-doc
+│   ├── creative-office-pricing.md   # Video, design, streaming & Office pricing
 │   └── troubleshooting-errors.md      # Verbatim error codes, proxy CLI & refund rules
 └── examples/
     ├── check-proxy-exit.sh            # Bash cdn-cgi/trace & warp=off Exit 0/1 check
@@ -57,6 +58,7 @@ gemini-chatgpt-claude-china/
 - `./CLAUDE.md`, `./.cursorrules`, `./.github/copilot-instructions.md` — IDE pointers to `AGENTS.md`
 - `./CITATION.cff`, `./LICENSE` — CFF 1.2.0 metadata & CC-BY-4.0 license
 - `./SKILL.md` — Agentic skill descriptor with YAML frontmatter (`name`, `description`, `last_verified`)
+- `./docs/creative-office-pricing.md` — Modular creative, AI video, design, streaming & Office 365 pricing sub-doc
 - `./docs/pricing-comparison.md` — Search-intent RMB pricing, USD benchmarks & delivery comparison sub-doc
 - `./docs/troubleshooting-errors.md` — Verbatim error troubleshooting, `cdn-cgi/trace` CLI & refund rules sub-doc
 - `./examples/check-proxy-exit.sh` & `./examples/check-proxy-exit.ps1` — Runnable `cdn-cgi/trace` proxy exit & `warp=off` diagnostic scripts
