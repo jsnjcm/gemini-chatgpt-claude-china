@@ -1,7 +1,7 @@
 # Creative, Design, Video & Office Subscriptions in China (2026) — RMB Pricing & Warranty
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [大模型定价对比 (pricing-comparison.md)](./pricing-comparison.md) ｜ [报错排查 (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T01:30:00+08:00`)
 
 **`docs/creative-office-pricing.md`** is the modular RMB pricing and warranty sub-document for **`gemini-chatgpt-claude-china`** covering non-LLM creative, AI video, design, search, streaming, and office subscriptions at **mChen AI Store (mchenhub.me)**. Every SKU supports Alipay/WeChat Pay checkout and 100% refunds on activation or delivery failure.
 
@@ -10,7 +10,7 @@
 
 - **Video & Avatar AI**: Kling AI Standard 1-Month (**¥52.28**, 660–1,000 credits, 2-day warranty) | HeyGen Pro 1-Month (**¥201.00**, ~43% below $49/mo official, 2-day warranty) | CapCut Pro 1-Month (**¥30.00**, max 2 devices, 29-day Pro warranty)
 - **Design & AI Search**: Canva Pro SLOT Annual (**¥70.00/yr**, team invite, 1-year warranty) | Perplexity Pro 7-Day Trial (**¥25.00**, web search, no API credits) | Muse AI Finished Account (**¥12.00**, 10/300B quota, 7,700+ sold, 1-hour first-login warranty)
-- **Streaming & Office**: YouTube Premium Monthly CDK (**¥62.00**, ad-free + YT Music) | Microsoft Office 365 Plus 12-Month (**¥23.00**, desktop activation + cloud storage)
+- **Streaming & Office**: YouTube Premium Monthly CDK (**¥62.00**, ad-free + YT Music) | Microsoft Office 365 Plus 12-Month (**¥23.00**, Word/Excel/PPT/OneNote/Forms on up to 5 Windows PCs, 24h warranty)
 
 <a id="catalog-video-design"></a>
 ### 1. 视频与设计 AI 工具多少钱？可灵 / Heygen / CapCut / Canva / Perplexity / Muse 报价
@@ -34,7 +34,7 @@
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
 | YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 去广告、后台播放、含 YouTube Music（[YouTube Premium 攻略](https://github.com/jsnjcm/youtube-premium-china)） | [下单：YouTube Premium 月费](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=gemini-chatgpt-claude-china) |
-| Microsoft Office 365 Plus 成品账号（12个月） | **¥23.00** | 自动发货 | 12 个月有效期，含多端 Office 激活与云盘空间 | [下单：Office 365 12个月](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=gemini-chatgpt-claude-china) |
+| Microsoft Office 365 Plus 成品账号（12个月） | **¥23.00** | 自动发货 | Word/Excel/PPT/OneNote/Forms，最多 5 台 Windows 电脑，24h 质保（[Office 365 购买指南](https://github.com/jsnjcm/microsoft-office365-account)） | [下单：Office 365 12个月](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=gemini-chatgpt-claude-china) |
 
 <a id="creative-benchmarks"></a>
 ## How Much Do Creative & Media Tools Save vs. Official USD Pricing?

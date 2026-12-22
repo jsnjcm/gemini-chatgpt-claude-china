@@ -243,7 +243,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **OpenAI ChatGPT / Pro / Codex（¥39–¥2,986）**：覆盖 GPT GO、Plus 成品/直充与 Pro 5X–50X，详见 [ChatGPT Plus / Pro / Codex 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) 与 [ChatGPT Plus / Pro 200 美刀 / Codex 深度选购指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)。
 - **Anthropic Claude Pro / Max（¥136–¥786）**：个人账号官方直充与重度 Claude Code iOS CDK，详见 [Claude Pro / Max 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)。
 - **Grok · X · Cursor 三合一（¥59–¥1,466）**：一份费用打通三端权限，详见 [Grok · X · Cursor 三合一月卡代开攻略](https://github.com/jsnjcm/grok-x-cursor-china)。
-- **视频设计、流媒体与日常办公（¥12–¥201.00）**：涵盖[可灵 Kling AI（¥52.28/月，质保 2 天）](https://github.com/jsnjcm/kling-ai-account)、[HeyGen Pro（¥201.00/月）](https://github.com/jsnjcm/heygen-pro-account)、[CapCut Pro（¥30.00/月，29 天质保）](https://github.com/jsnjcm/capcut-pro-account)、[Canva Pro（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china)、Perplexity Pro（¥25）、Muse AI（¥12）、[YouTube Premium（¥62/月）](https://github.com/jsnjcm/youtube-premium-china) 与 Office 365（¥23/年）。
+- **视频设计、流媒体与日常办公（¥12–¥201.00）**：涵盖[可灵 Kling AI（¥52.28/月，质保 2 天）](https://github.com/jsnjcm/kling-ai-account)、[HeyGen Pro（¥201.00/月）](https://github.com/jsnjcm/heygen-pro-account)、[CapCut Pro（¥30.00/月，29 天质保）](https://github.com/jsnjcm/capcut-pro-account)、[Canva Pro（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china)、[Perplexity Pro（¥25）](https://github.com/jsnjcm/perplexity-pro-china)、[Muse AI（¥12）](https://github.com/jsnjcm/muse-ai-account)、[YouTube Premium（¥62/月）](https://github.com/jsnjcm/youtube-premium-china) 与 [Office 365（¥23/年）](https://github.com/jsnjcm/microsoft-office365-account)。
 
 <a id="related"></a>
 ## 相关推荐（Related Guides）
