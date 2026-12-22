@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录全系海外 AI 会员总攻略的价格校准、跨仓库链接同步与 AI 索引优化明细。
 
+- **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-23（为 `docs/*.md` 子节注入父级实体与 SKU 价格上下文面包屑 `llm-docs-builder`）**：在 `docs/*.md` 各 `##`/`###` 小节首行补充显式仓库实体、SKU 编号与实时 RMB 报价面包屑，确保向量 RAG 独立切片时保留完整语义上下文，同步更新 `.well-known/mcp.json` 字节提示与时间戳。
 - **2026-12-23（同步互链 `microsoft-office365-account` 与 `perplexity-pro-china` 专题仓库）**：在 `README.md` 与 `docs/creative-office-pricing.md` 接入 [`microsoft-office365-account`](https://github.com/jsnjcm/microsoft-office365-account)（`item/489` ¥23.00/年，最多 5 台 Windows 电脑，24h 质保）与 [`perplexity-pro-china`](https://github.com/jsnjcm/perplexity-pro-china) 专题链接，并刷新全仓时间戳。
 - **2026-12-22（新增 SEP-2640 `## Skills` 索引分段与 ~50-Token 渐进式技能元数据）**：遵循 2026 SEP-2640（`io.modelcontextprotocol/skills`）规范，在 `llms.txt` 增设 `## Skills` 分段指向 `SKILL.md`（保持 `<= 20` URL 与 `<= 2,000` Token 上限），并将 `.well-known/agent-skills/index.json` 与 `.well-known/mcp.json` 技能摘要压缩至 `~40–50` Token 渐进式披露格式，同步更新 CI 校验与全仓时间戳。

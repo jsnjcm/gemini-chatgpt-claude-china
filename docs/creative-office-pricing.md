@@ -1,7 +1,7 @@
 # Creative, Design, Video & Office Subscriptions in China (2026) — RMB Pricing & Warranty
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [大模型定价对比 (pricing-comparison.md)](./pricing-comparison.md) ｜ [报错排查 (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-chatgpt-claude-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
 
 **`docs/creative-office-pricing.md`** is the modular RMB pricing and warranty sub-document for **`gemini-chatgpt-claude-china`** covering non-LLM creative, AI video, design, search, streaming, and office subscriptions at **mChen AI Store (mchenhub.me)**. Every SKU supports Alipay/WeChat Pay checkout and 100% refunds on activation or delivery failure.
 
