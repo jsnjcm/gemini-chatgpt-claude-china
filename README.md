@@ -348,9 +348,9 @@ gemini-chatgpt-claude-china/
 
 本更新日志按时间倒序记录全系海外 AI 会员总攻略的价格校准、模块化拆分与 AI 索引优化明细。
 
+- **2026-12-23（CI `H1->H2->H3` 标题树、`.gitattributes` 索引与 `.meta.json` 一致性校验）**：对齐 `.meta.json` 与 GitHub About 元数据，并在 `seo-lint.yml` 强制校验标题连续性、`*.md linguist-detectable=true` 与元数据规范，同步更新 `.well-known/mcp.json`。
 - **2026-12-23（CI 14 天时效性门禁与 40–167 词段落可引用性校验）**：在 `seo-lint.yml` 校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 14 天时效一致性，并确保英文核心 Answer-First 首段保持 40–167 词可引用窗口，同步更新 `.well-known/mcp.json`。
 - **2026-12-23（为 `docs/*.md` 子节注入父级实体与 SKU 价格上下文面包屑 `llm-docs-builder`）**：在 `docs/*.md` 各 `##`/`###` 小节首行补充显式仓库实体、SKU 编号与实时 RMB 报价面包屑，确保向量 RAG 独立切片时保留完整语义上下文，同步更新 `.well-known/mcp.json` 字节提示与时间戳。
 - **2026-12-22（新增 SEP-2640 `## Skills` 索引分段与 ~50-Token 渐进式技能元数据）**：遵循 2026 SEP-2640（`io.modelcontextprotocol/skills`）规范，在 `llms.txt` 增设 `## Skills` 分段指向 `SKILL.md`（保持 `<= 20` URL 与 `<= 2,000` Token 上限），并将 `.well-known/agent-skills/index.json` 与 `.well-known/mcp.json` 技能摘要压缩至 `~40–50` Token 渐进式披露格式，同步更新 CI 校验与全仓时间戳。
-- **2026-12-22（实施单文档上下文截断上限校验并拆分 `docs/creative-office-pricing.md`）**：在 `.github/workflows/seo-lint.yml` 新增单文档体积硬上限（`README.md <= 40 KB`、`docs/*.md <= 16 KB`）；将创作/设计/办公会员价目表拆分至 [`docs/creative-office-pricing.md`](./docs/creative-office-pricing.md) 并精简主表冗余锚文本，同步更新 `README.en.md`、`AGENTS.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 
 > 📜 **完整历史记录**：查看 [CHANGELOG.md](./CHANGELOG.md) 获取全部历史价格校准与 GEO 优化记录。

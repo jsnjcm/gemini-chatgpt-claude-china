@@ -357,6 +357,7 @@ gemini-chatgpt-claude-china/
 
 本更新日志按时间倒序记录全系海外 AI 会员总攻略的价格校准、模块化拆分与 AI 索引优化明细。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-22（实施单文档上下文截断上限校验并拆分 `docs/creative-office-pricing.md`）**：在 `.github/workflows/seo-lint.yml` 新增单文档体积硬上限（`README.md <= 40 KB`、`docs/*.md <= 16 KB`）；将创作/设计/办公会员价目表拆分至 [`docs/creative-office-pricing.md`](./docs/creative-office-pricing.md) 并精简主表冗余锚文本，同步更新 `README.en.md`、`AGENTS.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（补全 `README.en.md` 目录导航并校验 ASCII 锚点与 `llms.txt` 2,000-Token 预算）**：在 `README.en.md` 顶部增补 `#toc` 导航条，并在 CI 强制校验全部 `##`/`###` ASCII 锚点、TOC 完整性与 `llms.txt` Token 上限。
